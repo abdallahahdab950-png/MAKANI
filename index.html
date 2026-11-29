@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكاني</title>
+<style>
+:root{--bg:#eef3f1;--card:#fff;--fg:#14231f;--mute:#566963;--line:#cfdcd7;--accent:#0f6b57;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1715;--card:#16231f;--fg:#e6efec;--mute:#9bb0a9;--line:#2a3d37;--accent:#5cc6a8;--on:#06251d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Tahoma,"Segoe UI",sans-serif}
+.wrap{max-width:70rem;margin:auto;padding:12px 16px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+h1{margin:0 0 8px;color:var(--accent);font-size:1.5rem}h2{font-size:1.1rem;margin:22px 0 10px}
+.row{display:flex;gap:6px;overflow-x:auto;padding:3px}
+button,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 13px}
+button{cursor:pointer;white-space:nowrap}button[aria-pressed=true]{background:var(--accent);color:var(--on)}
+a{color:var(--fg);font-weight:700;text-decoration:none;unicode-bidi:plaintext}a:hover{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0;overflow-wrap:anywhere}
+.thumb{border:0;border-radius:8px;padding:0;aspect-ratio:16/9;width:100%;background:#000;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}iframe.thumb{display:block}
+.mute{color:var(--mute);font-size:.85rem;margin:0}.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;font-size:.85rem}
+textarea{width:100%;border-radius:8px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>مكاني</h1><div class="row" id="secs"></div><div class="row" id="tabs"></div></div></header>
+<main class="wrap"><p class="mute" id="info">جارٍ التحميل…</p><div id="out"></div></main>
+<script>
+const $=id=>document.getElementById(id);
+const TABS={news:"أخبار",video:"فيديوهات",short:"شورتس",courses:"كورسات",tools:"أدوات",skills:"مهارات"};
+let S=[],D={items:[],failed:[]},sec="world",tab="news",lang="",more=false,saved={};
+try{saved=JSON.parse(localStorage.getItem("makani")||"{}")}catch(e){}
+function store(){try{localStorage.setItem("makani",JSON.stringify(saved))}catch(e){$("info").textContent="تعذّر الحفظ في هذا المتصفح."}}
+function el(t,text,cls){const e=document.createElement(t);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function btn(text,on,fn){const b=el("button",text);b.type="button";if(on!==null)b.setAttribute("aria-pressed",on);b.onclick=fn;return b}
+function card(i){
+  const c=el("article","","card");
+  if(i.video&&/^[\w-]{11}$/.test(i.video)){
+    const t=btn("",null,()=>{const f=el("iframe","","thumb");f.src="https://www.youtube-nocookie.com/embed/"+i.video+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; fullscreen";f.title=i.title;t.replaceWith(f)});
+    t.className="thumb";const im=el("img");im.src="https://i.ytimg.com/vi/"+i.video+"/hqdefault.jpg";im.alt="تشغيل: "+i.title;im.loading="lazy";t.append(im);c.append(t)}
+  const a=el("a",i.title);if(/^https?:\/\//.test(i.url)){a.href=i.url;a.target="_blank";a.rel="noopener"}c.append(a);
+  if(i.source)c.append(el("p",i.source+(i.date?" · "+new Date(i.date).toLocaleDateString("ar-LB"):""),"mute"));
+  const acts=el("div","","acts"),s=saved[i.url];
+  acts.append(btn(s?"إزالة من مكتبتي":"احفظ",!!s,()=>{if(s)delete saved[i.url];else saved[i.url]={...i,note:""};store();render()}));
+  c.append(acts);
+  if(s&&sec==="saved"){const n=el("textarea");n.placeholder="طبّقته؟ شو تعلمت وشو رح تعمل";n.value=s.note||"";n.setAttribute("aria-label","ملاحظة التطبيق");n.oninput=()=>{s.note=n.value;store()};c.append(n)}
+  return c;
+}
+function grid(list){const g=el("div","","grid");g.append(...list.map(card));return g}
+function render(){
+  $("secs").replaceChildren(...[...S.map(s=>[s.id,s.name]),["saved","مكتبتي"]].map(([id,n])=>btn(n,sec===id,()=>{sec=id;more=false;const s=S.find(x=>x.id===id);if(s&&!has(s,tab))tab=Object.keys(TABS).find(t=>has(s,t));render();scrollTo(0,0)})));
+  const out=$("out");out.replaceChildren();const s=S.find(x=>x.id===sec);
+  if(!s){$("tabs").replaceChildren();const l=Object.values(saved);out.append(l.length?grid(l):el("p","مكتبتك فارغة. اضغط «احفظ» على أي بطاقة. المحفوظات تبقى على هذا الجهاز.","mute"));return}
+  $("tabs").replaceChildren(...Object.keys(TABS).filter(t=>has(s,t)).map(t=>btn(TABS[t],tab===t,()=>{tab=t;more=false;render()})),...["news","video","short"].includes(tab)?[["","كل اللغات"],["ar","عربي"],["en","English"]].map(([v,n])=>btn(n,lang===v,()=>{lang=v;render()})):[]);
+  if(tab==="skills"){for(const k of s.skills||[]){out.append(el("p","• "+k))}return}
+  if(tab==="courses"||tab==="tools"){out.append(grid(s[tab]||[]));return}
+  let l=items(s.id,tab).filter(i=>!lang||i.lang===lang);
+  if(!l.length){out.append(el("p","لا يوجد محتوى هنا بعد. يظهر بعد التحديث التالي.","mute"));return}
+  if(s.id==="world"){
+    const near=l.filter(i=>/لبنان|بيروت|Leban|Beirut/i.test(i.title));
+    if(near.length){out.append(el("h2","يخص لبنان"),grid(near.slice(0,6)),el("h2","العالم"));l=l.filter(i=>!near.includes(i))}}
+  out.append(grid(l.slice(0,more?60:9)));
+  if(!more&&l.length>9){const b=btn("عرض المزيد",null,()=>{more=true;render()});b.style.marginTop="16px";out.append(b)}
+}
+function items(id,t){return D.items.filter(i=>i.section===id&&(t==="news"?i.kind==="news":i.kind==="video"&&i.short===(t==="short")))}
+function has(s,t){if(t==="news")return !!(s.feeds||[]).length;if(t==="video")return !!(s.channels||[]).length;if(t==="short")return !!items(s.id,t).length;return !!(s[t]||[]).length}
+async function load(f){const r=await fetch(f,{cache:"no-store"});if(!r.ok)throw 0;return r.json()}
+(async()=>{
+  try{S=await load("sources.json")}catch(e){$("info").textContent="تعذّر تحميل المصادر. افتح الموقع من رابط GitHub Pages.";return}
+  try{D=await load("data.json");$("info").textContent="آخر تحديث: "+new Date(D.updated).toLocaleString("ar-LB")+(D.failed.length?" · مصادر لم تُقرأ: "+D.failed.map(f=>f.name).join("، "):"")}
+  catch(e){$("info").textContent="لم يحصل أول تحديث بعد."}
+  render();
+})();
+</script>
+</body>
+</html>

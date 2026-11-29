@@ -1,0 +1,454 @@
+[
+ {
+  "id": "world",
+  "name": "أخبار العالم وما يؤثر علينا",
+  "feeds": [
+   {
+    "name": "BBC عربي",
+    "url": "https://feeds.bbci.co.uk/arabic/rss.xml",
+    "lang": "ar"
+   },
+   {
+    "name": "فرانس 24",
+    "url": "https://www.france24.com/ar/rss",
+    "lang": "ar"
+   },
+   {
+    "name": "BBC Middle East",
+    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+    "lang": "en"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "lang": "en"
+   }
+  ],
+  "skills": [
+   "قارن الخبر المهم بين مصدرين",
+   "افصل بين الخبر والرأي",
+   "اسأل: هل يؤثر عليّ هذا الأسبوع؟"
+  ]
+ },
+ {
+  "id": "ai",
+  "name": "الذكاء الاصطناعي",
+  "feeds": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "lang": "en"
+   },
+   {
+    "name": "Google AI",
+    "url": "https://blog.google/technology/ai/rss/",
+    "lang": "en"
+   },
+   {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "lang": "en"
+   },
+   {
+    "name": "TechCrunch AI",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "lang": "en"
+   },
+   {
+    "name": "البوابة العربية للأخبار التقنية",
+    "url": "https://aitnews.com/feed/",
+    "lang": "ar"
+   }
+  ],
+  "channels": [
+   {
+    "name": "مدرسة الذكاء الاصطناعي",
+    "url": "https://www.youtube.com/@ArabianAiSchool",
+    "lang": "ar"
+   },
+   {
+    "name": "أسامة الكلثمي",
+    "url": "https://www.youtube.com/@kalthami0",
+    "lang": "ar"
+   },
+   {
+    "name": "Abu Bakr Soliman",
+    "url": "https://www.youtube.com/@bakrianoo",
+    "lang": "ar"
+   },
+   {
+    "name": "Ali Shahin",
+    "url": "https://www.youtube.com/@AliShahin",
+    "lang": "ar"
+   },
+   {
+    "name": "Matt Wolfe",
+    "url": "https://www.youtube.com/@mreflow",
+    "lang": "en"
+   },
+   {
+    "name": "AI Explained",
+    "url": "https://www.youtube.com/@aiexplained-official",
+    "lang": "en"
+   },
+   {
+    "name": "IBM Technology",
+    "url": "https://www.youtube.com/@IBMTechnology",
+    "lang": "en"
+   },
+   {
+    "name": "Andrej Karpathy",
+    "url": "https://www.youtube.com/@AndrejKarpathy",
+    "lang": "en"
+   },
+   {
+    "name": "n8n",
+    "url": "https://www.youtube.com/@n8n-io",
+    "lang": "en"
+   }
+  ],
+  "courses": [
+   {
+    "title": "Anthropic Academy",
+    "url": "https://anthropic.skilljar.com/"
+   },
+   {
+    "title": "دورة الوكلاء من Hugging Face",
+    "url": "https://huggingface.co/learn/agents-course"
+   }
+  ],
+  "tools": [
+   {
+    "title": "Claude",
+    "url": "https://claude.ai/"
+   },
+   {
+    "title": "ChatGPT",
+    "url": "https://chatgpt.com/"
+   },
+   {
+    "title": "Gemini",
+    "url": "https://gemini.google.com/"
+   },
+   {
+    "title": "n8n للأتمتة",
+    "url": "https://n8n.io/"
+   },
+   {
+    "title": "توثيق n8n",
+    "url": "https://docs.n8n.io/"
+   }
+  ],
+  "skills": [
+   "كتابة طلبات واضحة للنماذج",
+   "أتمتة مهمة متكررة بـ n8n",
+   "بناء وكيل صغير واختباره",
+   "التحقق من إجابات النماذج"
+  ]
+ },
+ {
+  "id": "mkt",
+  "name": "التسويق",
+  "feeds": [
+   {
+    "name": "Marketing Dive",
+    "url": "https://www.marketingdive.com/feeds/news/",
+    "lang": "en"
+   },
+   {
+    "name": "Seth Godin",
+    "url": "https://seths.blog/feed/atom/",
+    "lang": "en"
+   }
+  ],
+  "channels": [
+   {
+    "name": "خالد يوسف",
+    "url": "https://www.youtube.com/c/KhaledYousefKYMarketing",
+    "lang": "ar"
+   },
+   {
+    "name": "محمد عزيز",
+    "url": "https://www.youtube.com/c/MarketerAziz",
+    "lang": "ar"
+   },
+   {
+    "name": "سارة السيد",
+    "url": "https://www.youtube.com/c/BashMarkterah",
+    "lang": "ar"
+   },
+   {
+    "name": "HubSpot Marketing",
+    "url": "https://www.youtube.com/@HubSpotMarketing",
+    "lang": "en"
+   },
+   {
+    "name": "Ahrefs",
+    "url": "https://www.youtube.com/@AhrefsCom",
+    "lang": "en"
+   }
+  ],
+  "courses": [
+   {
+    "title": "HubSpot: التسويق الجاذب",
+    "url": "https://academy.hubspot.com/courses/inbound-marketing"
+   },
+   {
+    "title": "إدارة الحملات الرقمية (رواق)",
+    "url": "https://rwaq.org/course/course-v1-edrakk-e101-2026/"
+   },
+   {
+    "title": "مهارات من Google",
+    "url": "https://grow.google/intl/mena/courses-and-tools"
+   }
+  ],
+  "tools": [
+   {
+    "title": "Google Trends",
+    "url": "https://trends.google.com/"
+   },
+   {
+    "title": "Canva",
+    "url": "https://www.canva.com/"
+   },
+   {
+    "title": "مكتبة إعلانات Meta",
+    "url": "https://www.facebook.com/ads/library/"
+   }
+  ],
+  "skills": [
+   "تحديد العميل المستهدف",
+   "كتابة عرض واضح",
+   "صناعة محتوى",
+   "قراءة نتائج الإعلانات"
+  ]
+ },
+ {
+  "id": "sales",
+  "name": "المبيعات والإقناع",
+  "channels": [
+   {
+    "name": "أحمد خليفة",
+    "url": "https://www.youtube.com/channel/UCAAGRwbEF_hhpmdGsGsOioA",
+    "lang": "ar"
+   },
+   {
+    "name": "إيهاب مسلم",
+    "url": "https://www.youtube.com/user/ehabmes",
+    "lang": "ar"
+   },
+   {
+    "name": "Alex Hormozi",
+    "url": "https://www.youtube.com/@AlexHormozi",
+    "lang": "en"
+   },
+   {
+    "name": "Jeremy Miner",
+    "url": "https://www.youtube.com/c/JeremyMiner",
+    "lang": "en"
+   }
+  ],
+  "courses": [
+   {
+    "title": "HubSpot: Inbound Sales",
+    "url": "https://academy.hubspot.com/courses/inbound-sales"
+   },
+   {
+    "title": "إدراك: البيع بذكاء",
+    "url": "https://www.edraak.org/en/programs/course/ss-v1/"
+   }
+  ],
+  "tools": [
+   {
+    "title": "HubSpot CRM",
+    "url": "https://www.hubspot.com/products/crm"
+   }
+  ],
+  "skills": [
+   "طرح الأسئلة قبل العرض",
+   "الإصغاء",
+   "التعامل مع الاعتراض",
+   "المتابعة بلا إزعاج"
+  ]
+ },
+ {
+  "id": "brand",
+  "name": "العلامة الشخصية",
+  "channels": [
+   {
+    "name": "GaryVee",
+    "url": "https://www.youtube.com/@garyvee",
+    "lang": "en"
+   },
+   {
+    "name": "The Futur",
+    "url": "https://www.youtube.com/@thefutur",
+    "lang": "en"
+   }
+  ],
+  "tools": [
+   {
+    "title": "LinkedIn",
+    "url": "https://www.linkedin.com/"
+   }
+  ],
+  "skills": [
+   "اختيار موضوع واحد تعرف به",
+   "توثيق ما تتعلمه",
+   "نشر منتظم",
+   "رواية قصة قصيرة"
+  ]
+ },
+ {
+  "id": "growth",
+  "name": "التنمية والوعي",
+  "channels": [
+   {
+    "name": "ياسر الحزيمي",
+    "url": "https://www.youtube.com/user/YasserHozaimy",
+    "lang": "ar"
+   },
+   {
+    "name": "Andrew Huberman",
+    "url": "https://www.youtube.com/@hubermanlab",
+    "lang": "en"
+   },
+   {
+    "name": "TED",
+    "url": "https://www.youtube.com/@TED",
+    "lang": "en"
+   }
+  ],
+  "courses": [
+   {
+    "title": "إدراك",
+    "url": "https://www.edraak.org/"
+   }
+  ],
+  "skills": [
+   "التفكير النقدي",
+   "إدارة الوقت",
+   "التأمل والكتابة اليومية",
+   "التواصل"
+  ]
+ },
+ {
+  "id": "culture",
+  "name": "الثقافة الاجتماعية",
+  "channels": [
+   {
+    "name": "الدحيح",
+    "url": "https://www.youtube.com/channel/UCtkPBlC5OK9N9qZEXHCt4Gw",
+    "lang": "ar"
+   },
+   {
+    "name": "بودكاست فنجان",
+    "url": "https://www.youtube.com/channel/UCWBI3Iqki0tlZQkZ-E3Hvpw",
+    "lang": "ar"
+   },
+   {
+    "name": "إذاعة ثمانية",
+    "url": "https://www.youtube.com/@thmanyahPodcasts",
+    "lang": "ar"
+   },
+   {
+    "name": "TED-Ed",
+    "url": "https://www.youtube.com/@TEDEd",
+    "lang": "en"
+   }
+  ],
+  "skills": [
+   "السؤال عن الدليل",
+   "فهم وجهة نظر مخالفة"
+  ]
+ },
+ {
+  "id": "en",
+  "name": "الإنجليزي",
+  "channels": [
+   {
+    "name": "BBC Learning English",
+    "url": "https://www.youtube.com/@bbclearningenglish",
+    "lang": "en"
+   }
+  ],
+  "courses": [
+   {
+    "title": "BBC Learning English",
+    "url": "https://www.bbc.co.uk/learningenglish"
+   }
+  ],
+  "skills": [
+   "استماع يومي",
+   "استعمال خمس كلمات جديدة في جمل"
+  ]
+ },
+ {
+  "id": "trade",
+  "name": "التداول",
+  "courses": [
+   {
+    "title": "مدرسة BabyPips",
+    "url": "https://www.babypips.com/learn/forex"
+   }
+  ],
+  "tools": [
+   {
+    "title": "TradingView",
+    "url": "https://www.tradingview.com/"
+   },
+   {
+    "title": "Investor.gov: الاحتيال الاستثماري",
+    "url": "https://www.investor.gov/protect-your-investments/fraud"
+   }
+  ],
+  "skills": [
+   "إدارة المخاطر",
+   "تدوين الصفقات",
+   "الشك بأي ربح مضمون"
+  ]
+ },
+ {
+  "id": "deen",
+  "name": "الدين والقرآن",
+  "tools": [
+   {
+    "title": "Quran.com",
+    "url": "https://quran.com/ar"
+   },
+   {
+    "title": "الدرر السنية",
+    "url": "https://dorar.net/"
+   }
+  ],
+  "courses": [
+   {
+    "title": "خطط التعلم في Quran.com",
+    "url": "https://quran.com/ar/learning-plans"
+   }
+  ],
+  "skills": [
+   "حفظ ومراجعة يومية"
+  ]
+ },
+ {
+  "id": "scam",
+  "name": "التوعية من النصب",
+  "tools": [
+   {
+    "title": "قوى الأمن الداخلي",
+    "url": "https://www.isf.gov.lb/"
+   },
+   {
+    "title": "نصائح FTC",
+    "url": "https://consumer.ftc.gov/"
+   }
+  ],
+  "channels": [],
+  "skills": [
+   "لا تضغط على رابط مفاجئ",
+   "لا ترسل رمز التحقق لأحد",
+   "تحقق من الجهة بنفسك"
+  ]
+ }
+]
