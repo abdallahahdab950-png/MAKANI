@@ -1,6 +1,380 @@
 {
- "updated": "2026-11-29T14:45:36.706340+00:00",
+ "updated": "2026-11-30T04:36:23.727993+00:00",
  "items": [
+  {
+   "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+   "date": "2026-11-30T03:57:40+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+   "date": "2026-11-30T03:56:57+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Robot dogs join the fight against Haitian gangs",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+   "date": "2026-11-30T03:42:48+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "‏رسائل الوالدين عبر قروب الواتس آب ‏ما بين متجاهل ومتفاعل",
+   "url": "https://www.youtube.com/shorts/4l27yRzJKpg",
+   "date": "2026-11-30T03:36:38+00:00",
+   "video": "4l27yRzJKpg",
+   "short": true,
+   "section": "growth",
+   "kind": "video",
+   "source": "ياسر الحزيمي",
+   "lang": "ar"
+  },
+  {
+   "title": "وسائل إعلام رسمية: زعيم كوريا الشمالية كيم جونغ أون يعتزم زيارة الصين",
+   "url": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20261130-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A7%D9%88%D9%86-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%B4%D9%8A-%D8%AC%D9%8A%D9%86-%D8%A8%D9%8A%D9%86%D8%BA-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86",
+   "date": "2026-11-30T03:02:18+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "من غزة إلى الهجرة والمناخ.. ماذا تعني هزيمة سانشيز للاتحاد الأوروبي؟",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261130-%D8%A7%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%87%D8%B2%D9%8A%D9%85%D8%A9-%D8%A8%D9%8A%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%86%D8%B4%D9%8A%D8%B2-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE",
+   "date": "2026-11-30T02:40:09+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "إسرائيل توافق على نشر \"دفعة أولية\" من قوة الاستقرار الدولية في غزة وتواصل غاراتها على القطاع",
+   "url": "https://www.bbc.com/arabic/articles/ckj05ej1lj6vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T02:25:07+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "Israel to seek death penalty for Palestinian in first case under new law",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "date": "2026-11-30T02:04:11+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
+   "date": "2026-11-30T01:55:24+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+   "date": "2026-11-30T01:39:59+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "ألبانيا: تجدد الاحتجاجات المناهضة للحكومة واشتباكات مع الشرطة لليوم الثاني على التوالي",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261130-%D8%A3%D9%84%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D8%AA%D9%8A%D8%B1%D8%A7%D9%86%D8%A7-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
+   "date": "2026-11-30T01:06:53+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+   "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+   "date": "2026-11-30T00:47:55+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "إسبانيا: الحزب الشعبي المحافظ وحزب فوكس يحققان أغلبية في الانتخابات العامة المبكرة، وسانشيز يقر بالهزيمة",
+   "url": "https://www.bbc.com/arabic/articles/cmp3vqg9641zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T00:37:38+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "إسبانيا: فوز اليمين في الانتخابات يمهد لعودة اليمين المتطرف إلى الحكومة بعد عقود",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261130-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D9%88%D8%B2-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%88%D9%81%D9%88%D9%83%D8%B3-%D8%A8%D8%A7%D9%84%D8%A3%D8%BA%D9%84%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%87%D8%B2%D9%8A%D9%85%D8%A9-%D8%B3%D8%A7%D9%86%D8%B4%D9%8A%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA",
+   "date": "2026-11-30T00:35:49+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+   "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+   "date": "2026-11-30T00:29:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "If you're closing 80% or more, you might be underpriced.",
+   "url": "https://www.youtube.com/shorts/5slCv-Vy0Ms",
+   "date": "2026-11-30T00:24:35+00:00",
+   "video": "5slCv-Vy0Ms",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "إسرائيل توافق على نشر قوة دولية في غزة وتحصر مهمتها بنزع سلاح حماس",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%86%D8%B4%D8%B1-%D9%82%D9%88%D8%A9-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%84%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%B3%D8%B7-%D8%B6%D8%BA%D9%88%D8%B7-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+   "date": "2026-11-29T23:52:39+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "الرياض تؤكد أن الحل السياسي هو الأفضل لإنهاء حرب اليمن وتعتبر عدن \"خطا أحمر\"",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%B9%D8%AF%D9%86-%D8%AE%D8%B7-%D8%A3%D8%AD%D9%85%D8%B1-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+   "date": "2026-11-29T23:26:35+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "التحالف يعترض صواريخ ومسيرة أطلقها الحوثيون، ويشترط موافقتهم على خطة سلام أممية لوقف الحرب",
+   "url": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T22:17:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "الـ AI كان هيضيّعله ميزانية الإعلان… لحد ما عمل الحركة دي",
+   "url": "https://www.youtube.com/shorts/cmLHay1gm6o",
+   "date": "2026-11-29T22:16:35+00:00",
+   "video": "cmLHay1gm6o",
+   "short": true,
+   "section": "mkt",
+   "kind": "video",
+   "source": "خالد يوسف",
+   "lang": "ar"
+  },
+  {
+   "title": "الانتخابات الإسبانية: اليمين واليمين المتطرف يحققان أغلبية مطلقة بعد فرز نحو 74% من الأصوات",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261129-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D8%A7%D9%81%D8%AA%D8%A9-%D8%AA%D8%B6%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%B3%D8%A7%D9%86%D8%B4%D9%8A%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AD%D9%83",
+   "date": "2026-11-29T21:57:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "date": "2026-11-29T21:54:57+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "date": "2026-11-29T21:29:31+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "تغطية خاصة لتشريعيات إسبانيا .. هل صدقت إستطلاعات الرأي؟",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%87%D9%84-%D8%B5%D8%AF%D9%82%D8%AA-%D8%A5%D8%B3%D8%AA%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A3%D9%8A",
+   "date": "2026-11-29T20:47:15+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Give value before you sell",
+   "url": "https://www.youtube.com/shorts/zKR7kxDN-OE",
+   "date": "2026-11-29T20:45:37+00:00",
+   "video": "zKR7kxDN-OE",
+   "short": true,
+   "section": "brand",
+   "kind": "video",
+   "source": "GaryVee",
+   "lang": "en"
+  },
+  {
+   "title": "مجموعة تضم 21 خبيرًا في التشفير تستعد لإصدار بيان وسط تكهنات بشأن الذكاء الاصطناعي",
+   "url": "https://aitnews.com/2026/11/29/%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%a8%d9%8a%d8%a7%d9%86-%d9%85%d8%b1%d8%aa%d9%82%d8%a8/",
+   "date": "2026-11-29T18:18:40+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "What posting more gets you",
+   "url": "https://www.youtube.com/shorts/Mz0yzM9X4Ac",
+   "date": "2026-11-29T17:00:27+00:00",
+   "video": "Mz0yzM9X4Ac",
+   "short": true,
+   "section": "brand",
+   "kind": "video",
+   "source": "GaryVee",
+   "lang": "en"
+  },
+  {
+   "title": "حسن الذوادي: لماذا لا تصل الأفلام العربية للعالمية؟ | بودكاست النشرة السينمائية",
+   "url": "https://www.youtube.com/watch?v=-4We6f08oh8",
+   "date": "2026-11-29T17:00:07+00:00",
+   "video": "-4We6f08oh8",
+   "short": false,
+   "section": "culture",
+   "kind": "video",
+   "source": "إذاعة ثمانية",
+   "lang": "ar"
+  },
+  {
+   "title": "نتنياهو وآيزنكوت يقرّان بوجود \"خلافات جوهرية\" عقب انتهاء مباحثاتهما",
+   "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T16:55:43+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "Sungrow تطلق PowerMatrix للطاقة الشمسية والتخزين في الشرق الأوسط وأفريقيا",
+   "url": "https://aitnews.com/2026/11/29/%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d8%b4%d9%85%d8%b3%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d8%ae%d8%b2%d9%8a%d9%86/",
+   "date": "2026-11-29T16:52:37+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "Know the script well enough to listen to the prospect.",
+   "url": "https://www.youtube.com/shorts/8y5nOsG5-gM",
+   "date": "2026-11-29T16:24:24+00:00",
+   "video": "8y5nOsG5-gM",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "How Fossil Fuel Companies Keep Your Energy Costs High | Jon Powers | TED",
+   "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+   "date": "2026-11-29T16:00:09+00:00",
+   "video": "-Kv_5EUjGaE",
+   "short": false,
+   "section": "growth",
+   "kind": "video",
+   "source": "TED",
+   "lang": "en"
+  },
+  {
+   "title": "Unfortunately, Business Really Is This Simple",
+   "url": "https://www.youtube.com/watch?v=oUmxbNB6BH0",
+   "date": "2026-11-29T15:36:48+00:00",
+   "video": "oUmxbNB6BH0",
+   "short": false,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "date": "2026-11-29T15:36:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
   {
    "title": "مبادرة \"رجال الفجر\" بين التشجيع الديني والجدل المجتمعي",
    "url": "https://www.bbc.com/arabic/articles/cj1dvqln2kvxo?at_medium=RSS&at_campaign=rss",
@@ -13,61 +387,6 @@
    "lang": "ar"
   },
   {
-   "title": "الإسبان يصوتون في الانتخابات العامة وسط منافسة محتدمة مع رئيس الوزراء سانشيز",
-   "url": "https://www.bbc.com/arabic/articles/cmp3vqg9641zo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T13:59:13+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "هل دخل فرانسوا هولاند فعليا سباق الانتخابات الرئاسية الفرنسية؟",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D9%87%D9%84-%D8%AF%D8%AE%D9%84-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%88%D8%A7-%D9%87%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%81%D8%B9%D9%84%D9%8A%D8%A7-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
-   "date": "2026-11-29T13:50:49+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-   "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
-   "date": "2026-11-29T13:45:06+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "الجيش الباكستاني يعلن نشر قوات في السعودية بعد أيام من اجتماع لدول \"تحالف مكة\"",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%B4%D8%B1-%D9%82%D9%88%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A3%D9%8A%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%84%D8%AF%D9%88%D9%84-%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%85%D9%83%D8%A9",
-   "date": "2026-11-29T13:44:02+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-   "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-   "date": "2026-11-29T13:40:35+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
    "title": "ماذا يحدث لأبقار نادك بعد تقاعدها وانتهاء سنوات إنتاجها للحليب؟ 🐄 #سوالف_بزنس.",
    "url": "https://www.youtube.com/shorts/vvrEJATKIJU",
    "date": "2026-11-29T13:30:09+00:00",
@@ -76,116 +395,6 @@
    "section": "culture",
    "kind": "video",
    "source": "إذاعة ثمانية",
-   "lang": "ar"
-  },
-  {
-   "title": "Arsenal vs Manchester City LIVE: Premier League",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss",
-   "date": "2026-11-29T13:30:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "نتنياهو وآيزنكوت يقرّان بوجود \"خلافات جوهرية\" عقب انتهاء مباحثاتهما",
-   "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T13:28:34+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-   "date": "2026-11-29T13:26:13+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-   "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-   "date": "2026-11-29T13:14:03+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-   "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-   "date": "2026-11-29T13:12:25+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "🔴 إسرائيل: آيزنكوت ينهي محادثاته مع نتانياهو دون التوصل إلى اتفاق بشأن تشكيل الحكومة",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%AD%D8%AF%D8%A9-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-   "date": "2026-11-29T13:00:32+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "التحالف: الحرب في اليمن قد تنتهي غداً إذا وافقت جماعة الحوثي على خطة السلام الأممية",
-   "url": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T12:55:22+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "Flames rise from burning ship near Strait of Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-   "date": "2026-11-29T12:55:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
-   "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
-   "date": "2026-11-29T12:50:44+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "برد الشتاء ونقص المساعدات يفاقمان معاناة النازحين بقطاع غزة",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%88%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D9%8A%D9%81%D8%A7%D9%82%D9%85%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
-   "date": "2026-11-29T12:49:04+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
    "lang": "ar"
   },
   {
@@ -211,39 +420,6 @@
    "lang": "ar"
   },
   {
-   "title": "الحنان ميلر: نتانياهو يسعى إلى تأجيل حسم تشكيل حكومة إسرائيلية حرصا على مستقبله السياسي",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D9%86-%D9%85%D9%8A%D9%84%D8%B1-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%B3%D8%B9%D9%89-%D8%A5%D9%84%D9%89-%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%AD%D8%B3%D9%85-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AD%D8%B1%D8%B5%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A",
-   "date": "2026-11-29T12:44:34+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "هل يمهد ملف الهجرة طريق اليمين نحو السلطة في إسبانيا؟",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D9%87%D9%84-%D8%AA%D9%85%D9%87%D8%AF-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9",
-   "date": "2026-11-29T12:21:10+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "الناخبون الإسبان يتوافدون على صناديق الاقتراع للإدلاء بأصواتهم في استحقاقات تشريعية حاسمة",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%A7%D9%84%D9%86%D8%A7%D8%AE%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86-%D9%8A%D8%AA%D9%88%D8%A7%D9%81%D8%AF%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D9%86%D8%A7%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%B9-%D9%84%D9%84%D8%A5%D8%AF%D9%84%D8%A7%D8%A1-%D8%A8%D8%A3%D8%B5%D9%88%D8%A7%D8%AA%D9%87%D9%85-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D9%82%D8%A7%D8%AA-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D8%AD%D8%A7%D8%B3%D9%85%D8%A9",
-   "date": "2026-11-29T12:19:15+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
    "title": "\"حققتُ مع صدام حسين، وهذا ما أخطأنا في فهمه\" - مقال في نيويورك تايمز",
    "url": "https://www.bbc.com/arabic/articles/cmvg2ryjx9x1o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-29T12:07:29+00:00",
@@ -264,17 +440,6 @@
    "kind": "video",
    "source": "IBM Technology",
    "lang": "en"
-  },
-  {
-   "title": "رحيل مايك لوف... الموسيقي الذي نقل أجواء شواطئ كاليفورنيا إلى العالم عبر \"بيتش بويز\"",
-   "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261129-%D8%B1%D8%AD%D9%8A%D9%84-%D9%85%D8%A7%D9%8A%D9%83-%D9%84%D9%88%D9%81-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A-%D9%86%D9%82%D9%84-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B9%D8%A8%D8%B1-%D8%A8%D9%8A%D8%AA%D8%B4-%D8%A8%D9%88%D9%8A%D8%B2",
-   "date": "2026-11-29T11:28:50+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
   },
   {
    "title": "The first rule of freelancing",
@@ -303,28 +468,6 @@
    "url": "https://www.youtube.com/shorts/lAvm6SXDDBI",
    "date": "2026-11-29T08:25:06+00:00",
    "video": "lAvm6SXDDBI",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
-   "title": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
-   "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T02:01:38+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "Match what their problems are to what you sell.",
-   "url": "https://www.youtube.com/shorts/BdPoJzl0oCY",
-   "date": "2026-11-29T00:24:46+00:00",
-   "video": "BdPoJzl0oCY",
    "short": true,
    "section": "sales",
    "kind": "video",
@@ -387,28 +530,6 @@
    "lang": "ar"
   },
   {
-   "title": "Show People How to Use What You Sell",
-   "url": "https://www.youtube.com/shorts/BTvsK-_2p98",
-   "date": "2026-11-28T17:00:26+00:00",
-   "video": "BTvsK-_2p98",
-   "short": true,
-   "section": "brand",
-   "kind": "video",
-   "source": "GaryVee",
-   "lang": "en"
-  },
-  {
-   "title": "Give people the option to pay you more.",
-   "url": "https://www.youtube.com/shorts/3hz3wVRWaso",
-   "date": "2026-11-28T16:24:26+00:00",
-   "video": "3hz3wVRWaso",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
    "title": "تيليجرام تحذر مستخدمي آيفون من مخاطر الاختراق وتدعوهم إلى تحديث هواتفهم",
    "url": "https://aitnews.com/2026/11/28/%d8%aa%d9%8a%d9%84%d9%8a%d8%ac%d8%b1%d8%a7%d9%85-%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a2%d9%8a%d9%81%d9%88%d9%86/",
    "date": "2026-11-28T16:20:35+00:00",
@@ -418,17 +539,6 @@
    "kind": "news",
    "source": "البوابة العربية للأخبار التقنية",
    "lang": "ar"
-  },
-  {
-   "title": "Listen to thsi video with your eyes closed",
-   "url": "https://www.youtube.com/shorts/Ww8emh6LcnM",
-   "date": "2026-11-28T14:04:38+00:00",
-   "video": "Ww8emh6LcnM",
-   "short": true,
-   "section": "brand",
-   "kind": "video",
-   "source": "GaryVee",
-   "lang": "en"
   },
   {
    "title": "How it all started",
@@ -541,17 +651,6 @@
    "lang": "ar"
   },
   {
-   "title": "Either sell extremely expensive to a select few or sell something super cheap to everyone. The",
-   "url": "https://www.youtube.com/shorts/vlQ2H-UIvdg",
-   "date": "2026-11-28T08:24:31+00:00",
-   "video": "vlQ2H-UIvdg",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
    "title": "They're Making Robot Bees Now?",
    "url": "https://www.youtube.com/shorts/gUlFwEG_lD0",
    "date": "2026-11-28T06:28:30+00:00",
@@ -574,7 +673,7 @@
    "lang": "ar"
   },
   {
-   "title": "Why You're Failing at Sales (And How to Fix Your Pricing) 24-Hours Only",
+   "title": "Don't Discount Your Work: The Art of Confident Pricing",
    "url": "https://www.youtube.com/watch?v=zmENYq6PJ-A",
    "date": "2026-11-27T22:08:33+00:00",
    "video": "zmENYq6PJ-A",
@@ -626,28 +725,6 @@
    "section": "ai",
    "kind": "video",
    "source": "أسامة الكلثمي",
-   "lang": "ar"
-  },
-  {
-   "title": "رويترز: اختراق منصة Cloud One السحابية للقوات الجوية الأمريكية",
-   "url": "https://aitnews.com/2026/11/27/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9/",
-   "date": "2026-11-27T16:53:58+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "بلومبرغ: وثائق تكشف وجود رقاقات إنفيديا «بلاكويل» الخاضعة لقيود التصدير في الصين",
-   "url": "https://aitnews.com/2026/11/27/%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%a8%d9%84%d8%a7%d9%83%d9%88%d9%8a%d9%84-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
-   "date": "2026-11-27T16:53:07+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
    "lang": "ar"
   },
   {
@@ -816,17 +893,6 @@
    "lang": "en"
   },
   {
-   "title": "The most teachable moments might happen when parents aren’t there #TEDTalks",
-   "url": "https://www.youtube.com/shorts/SRTivV6GlJw",
-   "date": "2026-11-26T20:00:33+00:00",
-   "video": "SRTivV6GlJw",
-   "short": true,
-   "section": "growth",
-   "kind": "video",
-   "source": "TED",
-   "lang": "en"
-  },
-  {
    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
    "date": "2026-11-26T16:00:00+00:00",
@@ -858,17 +924,6 @@
    "kind": "video",
    "source": "BBC Learning English",
    "lang": "en"
-  },
-  {
-   "title": "تتعدد تعريفات الإنسان، لكن ما الذي يحدد حقيقته؟ #بودكاست_فنجان.",
-   "url": "https://www.youtube.com/shorts/juQ87SMlfEY",
-   "date": "2026-11-26T14:00:30+00:00",
-   "video": "juQ87SMlfEY",
-   "short": true,
-   "section": "culture",
-   "kind": "video",
-   "source": "إذاعة ثمانية",
-   "lang": "ar"
   },
   {
    "title": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
@@ -1025,17 +1080,6 @@
    "lang": "ar"
   },
   {
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "date": "2026-11-25T22:44:32+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
    "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
    "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-25T22:18:06+00:00",
@@ -1044,28 +1088,6 @@
    "section": "world",
    "kind": "news",
    "source": "BBC Middle East",
-   "lang": "en"
-  },
-  {
-   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-   "date": "2026-11-25T20:03:27+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-   "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-   "date": "2026-11-25T19:54:57+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
    "lang": "en"
   },
   {
@@ -1839,17 +1861,6 @@
    "lang": "ar"
   },
   {
-   "title": "ارفع رأسك أنت سعودي .. 🇸🇦",
-   "url": "https://www.youtube.com/watch?v=IlYerB-a1c4",
-   "date": "2026-11-08T14:44:02+00:00",
-   "video": "IlYerB-a1c4",
-   "short": false,
-   "section": "growth",
-   "kind": "video",
-   "source": "ياسر الحزيمي",
-   "lang": "ar"
-  },
-  {
    "title": "7 KV-Cache | Build an LLM from Scratch with Pytorch | Ep.7",
    "url": "https://www.youtube.com/watch?v=71sbbJb6SNw",
    "date": "2026-11-05T22:54:32+00:00",
@@ -2030,17 +2041,6 @@
    "url": "https://www.youtube.com/watch?v=vvMgB3uilrA",
    "date": "2026-02-01T10:01:18+00:00",
    "video": "vvMgB3uilrA",
-   "short": false,
-   "section": "mkt",
-   "kind": "video",
-   "source": "خالد يوسف",
-   "lang": "ar"
-  },
-  {
-   "title": "Marketing Shots | Omar Ali | Ad analysis 2026",
-   "url": "https://www.youtube.com/watch?v=h7njMAmUWm4",
-   "date": "2026-01-31T18:11:45+00:00",
-   "video": "h7njMAmUWm4",
    "short": false,
    "section": "mkt",
    "kind": "video",
