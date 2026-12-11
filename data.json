@@ -1,21 +1,10 @@
 {
- "updated": "2026-12-10T05:02:56.941369+00:00",
+ "updated": "2026-12-11T04:55:32.953538+00:00",
  "items": [
   {
-   "title": "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما",
-   "url": "https://www.bbc.com/arabic/articles/c9x2e13z34k7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T04:11:24+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "Colombia’s president says drone missed him but killed a woman",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-   "date": "2026-12-10T04:08:43+00:00",
+   "title": "Will the US government shut down? Here’s what to know",
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
+   "date": "2026-12-11T04:26:04+00:00",
    "video": "",
    "short": false,
    "section": "world",
@@ -24,9 +13,9 @@
    "lang": "en"
   },
   {
-   "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-   "date": "2026-12-10T04:07:08+00:00",
+   "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+   "date": "2026-12-11T04:18:58+00:00",
    "video": "",
    "short": false,
    "section": "world",
@@ -35,9 +24,31 @@
    "lang": "en"
   },
   {
-   "title": "الأرصاد البريطانية تتوقع أن يكون عام 2027 الأكثر حرارة في العالم على الإطلاق",
-   "url": "https://www.france24.com/ar/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/20261210-%D8%A7%D9%84%D8%A7%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-2027-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%83%D8%AB%D8%B1-%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D9%86%D9%8A%D9%88",
-   "date": "2026-12-10T03:43:52+00:00",
+   "title": "US House votes again to end war on Iran, with support of four Republicans",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+   "date": "2026-12-11T04:16:11+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+   "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+   "date": "2026-12-11T03:25:55+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "إدارة ترامب تنهي الحماية المؤقتة لنحو 11 ألف لبناني في الولايات المتحدة",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261211-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84",
+   "date": "2026-12-11T03:16:14+00:00",
    "video": "",
    "short": false,
    "section": "world",
@@ -46,15 +57,829 @@
    "lang": "ar"
   },
   {
-   "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-   "date": "2026-12-10T03:42:56+00:00",
+   "title": "هل يمكن أن تكون صغيراً جداً على رفع الأثقال؟",
+   "url": "https://www.bbc.com/arabic/articles/cm0qjygpe1yeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T03:05:11+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "مجلس النواب الأمريكي يقر نصا رمزيا يطالب ترامب بسحب القوات من العمليات العسكرية ضد إيران",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261211-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%81%D9%88%D9%8A%D8%B6-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+   "date": "2026-12-11T02:52:31+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل",
+   "url": "https://www.bbc.com/arabic/articles/c38x021ykrp7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T02:49:56+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "Netanyahu is out. So what’s next for Palestinians?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+   "date": "2026-12-11T02:45:56+00:00",
    "video": "",
    "short": false,
    "section": "world",
    "kind": "news",
    "source": "Al Jazeera English",
    "lang": "en"
+  },
+  {
+   "title": "غزة: خمسة قتلى بينهم رضيع جراء الأمطار الغزيرة والبرد القارس",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%BA%D8%B2%D8%A9-%D8%AE%D9%85%D8%B3%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%B1%D8%B6%D9%8A%D8%B9-%D9%85%D9%88%D8%AC%D8%A9-%D8%A8%D8%B1%D8%AF-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D9%85%D8%A8%D8%A7%D9%86-%D9%86%D8%A7%D8%B2%D8%AD%D9%88%D9%86",
+   "date": "2026-12-11T02:33:49+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+   "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+   "date": "2026-12-11T02:23:25+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "نتانياهو خارج السلطة.. مستقبل سياسي غامض وإرث من الحروب والانقسامات",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D9%86%D9%8A%D8%A7%D9%85%D9%8A%D9%86-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%AE%D8%B1%D9%88%D8%AC-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+   "date": "2026-12-11T02:10:08+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+   "date": "2026-12-11T02:04:58+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "How to Deal With a Bossy Coworker Without Starting a Fight",
+   "url": "https://www.youtube.com/shorts/GfKQcUqJVbI",
+   "date": "2026-12-11T02:00:26+00:00",
+   "video": "GfKQcUqJVbI",
+   "short": true,
+   "section": "brand",
+   "kind": "video",
+   "source": "GaryVee",
+   "lang": "en"
+  },
+  {
+   "title": "US lawmakers blast Nvidia CEO after classified hearing",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+   "date": "2026-12-11T01:50:51+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "آيزنكوت ينهي حكم نتانياهو ويصبح رئيس الوزراء الخامس عشر في تاريخ إسرائيل",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%87%D9%8A-%D8%AD%D9%83%D9%85-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D9%8A%D8%B5%D8%A8%D8%AD-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%B9%D8%B4%D8%B1-%D9%81%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+   "date": "2026-12-11T01:31:46+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "date": "2026-12-11T00:55:42+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "غارات على اليمن بعد هجوم الحوثيين على الرياض.. توقف نفط إيران واستمرار التوتر في لبنان",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AD%D9%88%D8%AB%D9%8A-%D9%84%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AA%D9%88%D9%82%D9%81-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "date": "2026-12-11T00:37:58+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Software is not inherently valuable.",
+   "url": "https://www.youtube.com/shorts/K6M0BfcAaZQ",
+   "date": "2026-12-11T00:24:41+00:00",
+   "video": "K6M0BfcAaZQ",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "إسبانيا - المغرب: تسريبات أمنية تهز العلاقات الثنائية؟",
+   "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%88%D8%AC%D9%87%D8%A7-%D9%84%D9%88%D8%AC%D9%87/20261210-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9",
+   "date": "2026-12-10T23:02:36+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "من قيادة الجيش إلى رئاسة حكومة إسرائيل.. من هو غادي آيزنكوت؟",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D9%86%D9%8A%D8%A7%D9%85%D9%8A%D9%86-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
+   "date": "2026-12-10T22:28:34+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "date": "2026-12-10T21:20:03+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "date": "2026-12-10T21:14:59+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "نفسي اتكلم مع بني ادم #ali_shahin",
+   "url": "https://www.youtube.com/shorts/QeGnra1OlkU",
+   "date": "2026-12-10T20:15:02+00:00",
+   "video": "QeGnra1OlkU",
+   "short": true,
+   "section": "ai",
+   "kind": "video",
+   "source": "Ali Shahin",
+   "lang": "ar"
+  },
+  {
+   "title": "Voice and the uncanny valley",
+   "url": "https://seths.blog/2026/12/voice-and-the-uncanny-valley/",
+   "date": "2026-12-10T20:03:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Seth Godin",
+   "lang": "en"
+  },
+  {
+   "title": "قضية متفجرات ضهر البيدر: الحكومة اللبنانية تؤكد أنها \"لا تستهدف أيّ مكوّن لبناني\"",
+   "url": "https://www.bbc.com/arabic/articles/cqp86r52dw38o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T19:40:07+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "date": "2026-12-10T19:15:09+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "date": "2026-12-10T18:49:39+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "When to Reinvest Profits in Your Small Business",
+   "url": "https://www.youtube.com/shorts/zQndVhDQnc8",
+   "date": "2026-12-10T18:38:00+00:00",
+   "video": "zQndVhDQnc8",
+   "short": true,
+   "section": "brand",
+   "kind": "video",
+   "source": "GaryVee",
+   "lang": "en"
+  },
+  {
+   "title": "في خطوة غير مسبوقة.. بريطانيا تعلق تأشيرات الزيارة لمواطني إريتريا",
+   "url": "https://www.bbc.com/arabic/articles/cmqlq1ev7v9xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T18:30:27+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+   "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+   "date": "2026-12-10T18:13:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Marketing Dive",
+   "lang": "en"
+  },
+  {
+   "title": "Sociable: YouTube launches platform insights dashboard",
+   "url": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/",
+   "date": "2026-12-10T18:10:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Marketing Dive",
+   "lang": "en"
+  },
+  {
+   "title": "هل نستحم أكثر من اللازم؟ ولماذا ينشغل تيك توك بهذا السؤال؟",
+   "url": "https://www.bbc.com/arabic/articles/c65y1977g55qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T17:23:50+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "من كل 5 رسائل بتقفل عميل واحد بس؟ المشكلة مش في الإعلان 👀 #shorts",
+   "url": "https://www.youtube.com/shorts/9_8WyCpwb2k",
+   "date": "2026-12-10T17:00:35+00:00",
+   "video": "9_8WyCpwb2k",
+   "short": true,
+   "section": "mkt",
+   "kind": "video",
+   "source": "خالد يوسف",
+   "lang": "ar"
+  },
+  {
+   "title": "Stop Hardcoding Your Credentials",
+   "url": "https://www.youtube.com/shorts/C2cUt8y7uo4",
+   "date": "2026-12-10T17:00:11+00:00",
+   "video": "C2cUt8y7uo4",
+   "short": true,
+   "section": "ai",
+   "kind": "video",
+   "source": "IBM Technology",
+   "lang": "en"
+  },
+  {
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "date": "2026-12-10T17:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "date": "2026-12-10T17:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "date": "2026-12-10T17:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "date": "2026-12-10T16:39:55+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "You can start a local business with almost no dollars out of pocket.",
+   "url": "https://www.youtube.com/shorts/MCW41p7-6jU",
+   "date": "2026-12-10T16:24:31+00:00",
+   "video": "MCW41p7-6jU",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "ChatGPT spots man is having stroke in chat about tech support",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T16:09:02+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC Middle East",
+   "lang": "en"
+  },
+  {
+   "title": "عودة أحمد حلمي في حدوتة",
+   "url": "https://www.youtube.com/shorts/9eVeJuCzszU",
+   "date": "2026-12-10T16:02:03+00:00",
+   "video": "9eVeJuCzszU",
+   "short": true,
+   "section": "culture",
+   "kind": "video",
+   "source": "إذاعة ثمانية",
+   "lang": "ar"
+  },
+  {
+   "title": "الفكرة لعبقرية ولا التيم",
+   "url": "https://www.youtube.com/shorts/O4o8IG2SeAI",
+   "date": "2026-12-10T16:00:39+00:00",
+   "video": "O4o8IG2SeAI",
+   "short": true,
+   "section": "ai",
+   "kind": "video",
+   "source": "Ali Shahin",
+   "lang": "ar"
+  },
+  {
+   "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
+   "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
+   "date": "2026-12-10T16:00:32+00:00",
+   "video": "oVWem9yjsLY",
+   "short": false,
+   "section": "growth",
+   "kind": "video",
+   "source": "TED",
+   "lang": "en"
+  },
+  {
+   "title": "What You Hear When You Stop Talking | John Lloyd | TED",
+   "url": "https://www.youtube.com/watch?v=oTupgrHS4GU",
+   "date": "2026-12-10T16:00:23+00:00",
+   "video": "oTupgrHS4GU",
+   "short": false,
+   "section": "growth",
+   "kind": "video",
+   "source": "TED",
+   "lang": "en"
+  },
+  {
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "date": "2026-12-10T16:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "date": "2026-12-10T16:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Dove Men sets Super Bowl return as it mounts brand refresh",
+   "url": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
+   "date": "2026-12-10T15:41:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Marketing Dive",
+   "lang": "en"
+  },
+  {
+   "title": "What does it actually mean...",
+   "url": "https://www.youtube.com/shorts/KcABJTzw7F8",
+   "date": "2026-12-10T15:30:22+00:00",
+   "video": "KcABJTzw7F8",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Jeremy Miner",
+   "lang": "en"
+  },
+  {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "date": "2026-12-10T15:20:13+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "How to Check if AI Max Is Enabled in Google Ads",
+   "url": "https://www.youtube.com/shorts/tgEiALYxBnY",
+   "date": "2026-12-10T15:15:08+00:00",
+   "video": "tgEiALYxBnY",
+   "short": true,
+   "section": "mkt",
+   "kind": "video",
+   "source": "HubSpot Marketing",
+   "lang": "en"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "date": "2026-12-10T15:05:52+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "date": "2026-12-10T15:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "تعيين محقق عدلي في قضية متفجرات ضهر البيدر… ماذا تعني إحالتها إلى المجلس العدلي؟",
+   "url": "https://www.bbc.com/arabic/articles/cr782qyw399eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T14:58:23+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "date": "2026-12-10T14:58:02+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "لماذا تثير قضية مصري اعتنق المسيحية اهتماماً أمريكياً؟",
+   "url": "https://www.bbc.com/arabic/articles/c6wy4enm4nw3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T14:54:41+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "من اليمين القومي إلى اليسار والحريديم: من يحكم إسرائيل مع آيزنكوت؟",
+   "url": "https://www.bbc.com/arabic/articles/crd61e26x1g6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T14:35:24+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "🎉 Let's talk about parties!",
+   "url": "https://www.youtube.com/watch?v=8y-pS_nxf6U",
+   "date": "2026-12-10T14:12:47+00:00",
+   "video": "8y-pS_nxf6U",
+   "short": false,
+   "section": "en",
+   "kind": "video",
+   "source": "BBC Learning English",
+   "lang": "en"
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "date": "2026-12-10T14:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "CMOs see marketing’s business impact grow. CEOs aren’t so sure.",
+   "url": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/",
+   "date": "2026-12-10T14:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Marketing Dive",
+   "lang": "en"
+  },
+  {
+   "title": "سوّ ملف مهارة (Skill) ووفّر على نفسك الشرح كل مرة",
+   "url": "https://www.youtube.com/shorts/y3RpIa-JL8o",
+   "date": "2026-12-10T13:03:27+00:00",
+   "video": "y3RpIa-JL8o",
+   "short": true,
+   "section": "ai",
+   "kind": "video",
+   "source": "أسامة الكلثمي",
+   "lang": "ar"
+  },
+  {
+   "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
+   "url": "https://www.youtube.com/watch?v=XViYVrtQgYo",
+   "date": "2026-12-10T13:00:18+00:00",
+   "video": "XViYVrtQgYo",
+   "short": false,
+   "section": "growth",
+   "kind": "video",
+   "source": "Andrew Huberman",
+   "lang": "en"
+  },
+  {
+   "title": "لا تشيل هم أقدارك",
+   "url": "https://www.youtube.com/shorts/v5BRVWjAa1I",
+   "date": "2026-12-10T12:01:11+00:00",
+   "video": "v5BRVWjAa1I",
+   "short": true,
+   "section": "culture",
+   "kind": "video",
+   "source": "إذاعة ثمانية",
+   "lang": "ar"
+  },
+  {
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "date": "2026-12-10T12:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+   "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
+   "date": "2026-12-10T12:00:00+00:00",
+   "video": "FjtrS3hzXh0",
+   "short": false,
+   "section": "ai",
+   "kind": "video",
+   "source": "IBM Technology",
+   "lang": "en"
+  },
+  {
+   "title": "افضل كورس لاستعمال الذكاء الاصطناعي فالتسويق 2027",
+   "url": "https://www.youtube.com/watch?v=JIdSHcE-oxc",
+   "date": "2026-12-10T11:14:24+00:00",
+   "video": "JIdSHcE-oxc",
+   "short": false,
+   "section": "ai",
+   "kind": "video",
+   "source": "أسامة الكلثمي",
+   "lang": "ar"
+  },
+  {
+   "title": "Climate change might affect your coffee! ⏲️ 6 Minute English",
+   "url": "https://www.youtube.com/watch?v=AeaSvauKFAQ",
+   "date": "2026-12-10T11:04:50+00:00",
+   "video": "AeaSvauKFAQ",
+   "short": false,
+   "section": "en",
+   "kind": "video",
+   "source": "BBC Learning English",
+   "lang": "en"
+  },
+  {
+   "title": "Sticky and contagious",
+   "url": "https://seths.blog/2026/12/sticky-and-contagious/",
+   "date": "2026-12-10T10:03:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Seth Godin",
+   "lang": "en"
+  },
+  {
+   "title": "ليه العميل متمسك بمنافسك رغم إن عرضك أفضل؟!",
+   "url": "https://www.youtube.com/shorts/0MxsMc0XyNc",
+   "date": "2026-12-10T10:00:37+00:00",
+   "video": "0MxsMc0XyNc",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "أحمد خليفة",
+   "lang": "ar"
+  },
+  {
+   "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
+   "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+   "date": "2026-12-10T09:56:50+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "كاسبرسكي: هجمات أسرع واستهداف بنية الذكاء الاصطناعي في 2027",
+   "url": "https://aitnews.com/2026/12/10/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-2027/",
+   "date": "2026-12-10T09:49:47+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "ميتا تطلق Muse في الإمارات لإنجاز المهام بالذكاء الاصطناعي",
+   "url": "https://aitnews.com/2026/12/10/%d9%85%d9%8a%d8%aa%d8%a7-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
+   "date": "2026-12-10T09:35:37+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "إكسباند نورث ستار 2026 يناقش عوائد الذكاء الاصطناعي",
+   "url": "https://aitnews.com/2026/12/10/%d8%b9%d9%88%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+   "date": "2026-12-10T09:19:30+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10T09:18:08+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "كيف تغيرت استراتيجية إيران | بودكاست الفجر",
+   "url": "https://www.youtube.com/watch?v=QELUVgdANZA",
+   "date": "2026-12-10T09:00:35+00:00",
+   "video": "QELUVgdANZA",
+   "short": false,
+   "section": "culture",
+   "kind": "video",
+   "source": "إذاعة ثمانية",
+   "lang": "ar"
+  },
+  {
+   "title": "You can’t wish for both growth and comfort.",
+   "url": "https://www.youtube.com/shorts/ELeTUVOpels",
+   "date": "2026-12-10T08:26:34+00:00",
+   "video": "ELeTUVOpels",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "date": "2026-12-10T08:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "إريكسون واتصالات الإمارات تتعاونان لتطوير المجال الجوي الرقمي المدعوم بالجيل الخامس",
+   "url": "https://aitnews.com/2026/12/10/%d8%a5%d8%b1%d9%8a%d9%83%d8%b3%d9%88%d9%86-%d9%88%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%ac%d9%88%d9%8a%d8%a9/",
+   "date": "2026-12-10T05:59:12+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T05:49:20+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC Middle East",
+   "lang": "en"
+  },
+  {
+   "title": "درباس: نستعد لطرح جدار حماية للنماذج اللغوية الكبيرة مطلع 2027",
+   "url": "https://aitnews.com/2026/12/10/%d8%af%d8%b1%d8%a8%d8%a7%d8%b3-%d9%86%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b7%d8%b1%d8%ad-%d8%ac%d8%af%d8%a7%d8%b1-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d9%84%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%a7%d9%84/",
+   "date": "2026-12-10T05:15:02+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
   },
   {
    "title": "جاستن لي: QYRO تتخذ الإمارات بوابةً لدخول الشرق الأوسط بروبوتاتها الشخصية",
@@ -68,105 +893,6 @@
    "lang": "ar"
   },
   {
-   "title": "إسرائيل: آيزنكوت يعزز فرص تشكيل حكومته باتفاق مع حزب ديني والكنيست يصوت على الثقة الخميس",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%84%D8%A8%D9%8A%D8%AF-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AD%D8%B2%D8%A8-%D8%AF%D9%8A%D9%86%D9%8A",
-   "date": "2026-12-10T03:01:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
-   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-   "date": "2026-12-10T02:36:28+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-   "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-   "date": "2026-12-10T02:21:22+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Ukraine, US and Europe weigh peace talks with Russia",
-   "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-   "date": "2026-12-10T02:05:53+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-   "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-   "date": "2026-12-10T02:00:56+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "date": "2026-12-10T02:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "جينسن هوانغ: كم كان راتب رئيس إنفيديا قبل تخفيضه بأكثر من 99.99 في المئة؟",
-   "url": "https://www.bbc.com/arabic/articles/cj752ynx9x6vo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T01:53:15+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-   "date": "2026-12-10T01:16:11+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "date": "2026-12-10T00:38:14+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
    "title": "It's the stack of skills that creates exceptional outcomes.",
    "url": "https://www.youtube.com/shorts/vXUXeUyKHEo",
    "date": "2026-12-10T00:24:22+00:00",
@@ -178,48 +904,37 @@
    "lang": "en"
   },
   {
-   "title": "الكونغرس الأمريكي يتخلى عن خطط ترامب لتعزيز التعاون العسكري مع إسرائيل",
-   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261209-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D8%B9%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%85%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-   "date": "2026-12-09T23:49:19+00:00",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "date": "2026-12-10T00:00:00+00:00",
    "video": "",
    "short": false,
-   "section": "world",
+   "section": "ai",
    "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
+   "source": "Hugging Face",
+   "lang": "en"
   },
   {
-   "title": "الحوثيون يتبنون استهداف \"برج المملكة\" بالرياض وغارات توقع قتلى في صنعاء وتعز",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261209-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%82%D8%AA%D9%84%D9%89-%D9%81%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%88%D8%AA%D8%B9%D8%B2-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
-   "date": "2026-12-09T23:40:33+00:00",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "date": "2026-12-10T00:00:00+00:00",
    "video": "",
    "short": false,
-   "section": "world",
+   "section": "ai",
    "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
+   "source": "Hugging Face",
+   "lang": "en"
   },
   {
-   "title": "الحوثيون يتبنّون استهداف برج المملكة في الرياض، وارتفاع حصيلة قتلى غارة على صنعاء إلى 12",
-   "url": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T22:51:04+00:00",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "date": "2026-12-10T00:00:00+00:00",
    "video": "",
    "short": false,
-   "section": "world",
+   "section": "ai",
    "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "دوري أبطال أوروبا: ريال مدريد يهزم أرسنال ويتأهل إلى ثمن النهائي وليفربول يخسر على أرضه",
-   "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261209-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%83%D9%8A%D9%84%D9%8A%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%84-%D8%AB%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84",
-   "date": "2026-12-09T22:35:31+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
+   "source": "Hugging Face",
+   "lang": "en"
   },
   {
    "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -233,39 +948,6 @@
    "lang": "en"
   },
   {
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "date": "2026-12-09T22:26:39+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "date": "2026-12-09T22:19:32+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "إيران..هل تكشف صورة للحرس الثوري عن استخدام «ستارلينك» ضد القوات الأمريكية؟",
-   "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A3%D9%85-%D9%81%D8%A8%D8%B1%D9%83%D8%A9/20261209-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%87%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%B9%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%B3%D8%AA%D8%A7%D8%B1%D9%84%D9%8A%D9%86%D9%83-%D8%B6%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-   "date": "2026-12-09T22:18:59+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
    "title": "How to cold call in 2026...",
    "url": "https://www.youtube.com/shorts/8dQ77hWBebs",
    "date": "2026-12-09T22:00:07+00:00",
@@ -275,39 +957,6 @@
    "kind": "video",
    "source": "Jeremy Miner",
    "lang": "en"
-  },
-  {
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "date": "2026-12-09T21:48:56+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "منظمة إسبانية ترفع شكوى ضد إعلان \"لرايان إير\" يصف مدينة بالصحراء الغربية بأنها مغربية",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261209-%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%B4%D9%83%D9%88%D9%89-%D8%B6%D8%AF-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%84%D8%B1%D8%A7%D9%8A%D8%A7%D9%86-%D8%A5%D9%8A%D8%B1-%D9%8A%D8%B5%D9%81-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A8%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A3%D9%86%D9%87%D8%A7-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9",
-   "date": "2026-12-09T21:48:03+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "رئاسيات فرنسا 2027: مارين لوبان.. معادلة التوازن الصعبة بين المغرب والجزائر؟",
-   "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%88%D8%AC%D9%87%D8%A7-%D9%84%D9%88%D8%AC%D9%87/20261209-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-2027-%D9%85%D8%A7%D8%B1%D9%8A%D9%86-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B2%D9%86-%D8%A7%D9%84%D8%B5%D8%B9%D8%A8%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1",
-   "date": "2026-12-09T21:47:20+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
   },
   {
    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
@@ -329,28 +978,6 @@
    "section": "brand",
    "kind": "video",
    "source": "GaryVee",
-   "lang": "en"
-  },
-  {
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "date": "2026-12-09T21:17:22+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "date": "2026-12-09T20:53:13+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
    "lang": "en"
   },
   {
@@ -376,17 +1003,6 @@
    "lang": "ar"
   },
   {
-   "title": "AI’s Jevons paradox may be losing steam",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "date": "2026-12-09T20:04:30+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
    "title": "Honest review of the \"most realistic\" AI ever...",
    "url": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
    "date": "2026-12-09T20:00:15+00:00",
@@ -398,17 +1014,6 @@
    "lang": "en"
   },
   {
-   "title": "ماذا يعني انتقال هجمات الحوثيين إلى الأبراج التجارية في الرياض؟",
-   "url": "https://www.bbc.com/arabic/articles/c6m2lp7mn4kro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T19:50:11+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
    "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
    "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
    "date": "2026-12-09T19:40:00+00:00",
@@ -418,17 +1023,6 @@
    "kind": "news",
    "source": "Marketing Dive",
    "lang": "en"
-  },
-  {
-   "title": "لماذا يثير مقترح برلماني لخفض أسعار الفوط الصحية جدلاً في مصر؟",
-   "url": "https://www.bbc.com/arabic/articles/cmly5pl5x8l7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T19:17:11+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
   },
   {
    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -462,17 +1056,6 @@
    "kind": "video",
    "source": "n8n",
    "lang": "en"
-  },
-  {
-   "title": "بعد عامين على تغيير الحكم في سوريا: كيف تطورت العلاقات مع تركيا؟",
-   "url": "https://www.bbc.com/arabic/articles/cq5y1e3xm04ro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T17:12:03+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
   },
   {
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -517,39 +1100,6 @@
    "kind": "news",
    "source": "Google AI",
    "lang": "en"
-  },
-  {
-   "title": "🎉 Let's talk about parties!",
-   "url": "https://www.youtube.com/watch?v=8y-pS_nxf6U",
-   "date": "2026-12-09T16:39:52+00:00",
-   "video": "8y-pS_nxf6U",
-   "short": false,
-   "section": "en",
-   "kind": "video",
-   "source": "BBC Learning English",
-   "lang": "en"
-  },
-  {
-   "title": "State the facts and tell the truth.",
-   "url": "https://www.youtube.com/shorts/OyC3KF8Q7AU",
-   "date": "2026-12-09T16:24:41+00:00",
-   "video": "OyC3KF8Q7AU",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
-   "title": "ماذا تعني إحالة قضية متفجرات حزب الله إلى المجلس العدلي؟",
-   "url": "https://www.bbc.com/arabic/articles/cr782qyw399eo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T16:01:42+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
   },
   {
    "title": "Why Your AI Content Sounds Like Everyone Else’s (And How to Fix It)",
@@ -616,17 +1166,6 @@
    "kind": "news",
    "source": "Marketing Dive",
    "lang": "en"
-  },
-  {
-   "title": "آيزنكوت يوسّع ائتلافه الحكومي بانضمام \"يهدوت هتوراه\"، فماذا نعرف عن الحزب الديني؟",
-   "url": "https://www.bbc.com/arabic/articles/c9p83py8dyz6o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T14:47:10+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
   },
   {
    "title": "Iranian man denies spying on UK Foreign Office staff",
@@ -750,50 +1289,6 @@
    "lang": "ar"
   },
   {
-   "title": "إطلاق “بيان” .. نماذج ذكاء اصطناعي لمحاكاة تنوع اللهجات في المنطقة",
-   "url": "https://aitnews.com/2026/12/09/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%8a%d8%a7%d9%86-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-   "date": "2026-12-09T05:03:53+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "كاسبرسكي: 522 ألف ملف خبيث يوميًا في هجمات تنتحل أدوات الذكاء الاصطناعي",
-   "url": "https://aitnews.com/2026/12/09/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1/",
-   "date": "2026-12-09T04:45:20+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "What to Do When You’re Not Getting Promoted at Work",
-   "url": "https://www.youtube.com/shorts/0MbWesjsR4o",
-   "date": "2026-12-09T00:30:31+00:00",
-   "video": "0MbWesjsR4o",
-   "short": true,
-   "section": "brand",
-   "kind": "video",
-   "source": "GaryVee",
-   "lang": "en"
-  },
-  {
-   "title": "The team that gets better the fastest wins.",
-   "url": "https://www.youtube.com/shorts/3EgsWKDlHNk",
-   "date": "2026-12-09T00:24:30+00:00",
-   "video": "3EgsWKDlHNk",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
    "title": "Can love really be unconditional? #TED",
    "url": "https://www.youtube.com/shorts/6OaNijVeeE4",
    "date": "2026-12-09T00:00:02+00:00",
@@ -802,17 +1297,6 @@
    "section": "growth",
    "kind": "video",
    "source": "TED",
-   "lang": "en"
-  },
-  {
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "url": "https://huggingface.co/blog/recall-eval",
-   "date": "2026-12-09T00:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
    "lang": "en"
   },
   {
@@ -846,39 +1330,6 @@
    "section": "mkt",
    "kind": "news",
    "source": "Marketing Dive",
-   "lang": "en"
-  },
-  {
-   "title": "Should You Follow Your Passion or Choose a Safer Career?",
-   "url": "https://www.youtube.com/shorts/KVMFG6AL7fA",
-   "date": "2026-12-08T21:00:39+00:00",
-   "video": "KVMFG6AL7fA",
-   "short": true,
-   "section": "brand",
-   "kind": "video",
-   "source": "GaryVee",
-   "lang": "en"
-  },
-  {
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "date": "2026-12-08T20:06:21+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
-   "lang": "en"
-  },
-  {
-   "title": "How To Start A Sales Call... (Complete Guide)",
-   "url": "https://www.youtube.com/watch?v=TJq5x1Lg8no",
-   "date": "2026-12-08T19:27:10+00:00",
-   "video": "TJq5x1Lg8no",
-   "short": false,
-   "section": "sales",
-   "kind": "video",
-   "source": "Jeremy Miner",
    "lang": "en"
   },
   {
@@ -948,17 +1399,6 @@
    "lang": "en"
   },
   {
-   "title": "Focus first on what people do, not why you think they do it.",
-   "url": "https://www.youtube.com/shorts/oFdDKBZXDPU",
-   "date": "2026-12-08T16:24:50+00:00",
-   "video": "oFdDKBZXDPU",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
    "title": "How to walk correctly - Allegra Pearl",
    "url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
    "date": "2026-12-08T16:00:56+00:00",
@@ -967,17 +1407,6 @@
    "section": "culture",
    "kind": "video",
    "source": "TED-Ed",
-   "lang": "en"
-  },
-  {
-   "title": "Can the Sun Power Your Entire Life? | Actually Possible | TED",
-   "url": "https://www.youtube.com/watch?v=K3XG7ndEq74",
-   "date": "2026-12-08T16:00:28+00:00",
-   "video": "K3XG7ndEq74",
-   "short": false,
-   "section": "growth",
-   "kind": "video",
-   "source": "TED",
    "lang": "en"
   },
   {
@@ -992,28 +1421,6 @@
    "lang": "en"
   },
   {
-   "title": "The best campaigns of 2026 show how brands are listening to consumers",
-   "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
-   "date": "2026-12-08T13:51:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Marketing Dive",
-   "lang": "en"
-  },
-  {
-   "title": "ابني سيستم أتوميشن لشغلك | Automation vs AI Automation vs AI Agent على Make | محاضرة كاملة",
-   "url": "https://www.youtube.com/watch?v=Cvo2Sjit7tw",
-   "date": "2026-12-08T13:06:36+00:00",
-   "video": "Cvo2Sjit7tw",
-   "short": false,
-   "section": "mkt",
-   "kind": "video",
-   "source": "خالد يوسف",
-   "lang": "ar"
-  },
-  {
    "title": "أداة تحوّل مئات الفواتير لملف Excel في ثواني",
    "url": "https://www.youtube.com/shorts/pAKms2yMSk0",
    "date": "2026-12-08T13:04:14+00:00",
@@ -1023,17 +1430,6 @@
    "kind": "video",
    "source": "أسامة الكلثمي",
    "lang": "ar"
-  },
-  {
-   "title": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
-   "url": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
-   "date": "2026-12-08T13:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Marketing Dive",
-   "lang": "en"
   },
   {
    "title": "How This Site Grew 19x While Google Answered More Searches With AI",
@@ -1080,28 +1476,6 @@
    "lang": "en"
   },
   {
-   "title": "Talking about online shopping 📦 #englishpodcast #shopping",
-   "url": "https://www.youtube.com/shorts/spfOW4Q8Ns0",
-   "date": "2026-12-08T10:00:25+00:00",
-   "video": "spfOW4Q8Ns0",
-   "short": true,
-   "section": "en",
-   "kind": "video",
-   "source": "BBC Learning English",
-   "lang": "en"
-  },
-  {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "date": "2026-12-08T08:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "OpenAI",
-   "lang": "en"
-  },
-  {
    "title": "Two years after Assad, optimism gives way to realism in Syria",
    "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-08T05:53:15+00:00",
@@ -1113,50 +1487,6 @@
    "lang": "en"
   },
   {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "date": "2026-12-08T05:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "OpenAI",
-   "lang": "en"
-  },
-  {
-   "title": "Has eyewitness memory gotten a bad reputation? #TEDTalks",
-   "url": "https://www.youtube.com/shorts/YzDlRiEuv-w",
-   "date": "2026-12-08T00:00:27+00:00",
-   "video": "YzDlRiEuv-w",
-   "short": true,
-   "section": "growth",
-   "kind": "video",
-   "source": "TED",
-   "lang": "en"
-  },
-  {
-   "title": "Post-quantum SSH on the Hub",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "date": "2026-12-08T00:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
-   "lang": "en"
-  },
-  {
-   "title": "Email won’t tell you when it breaks. But your missed targets will.",
-   "url": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/",
-   "date": "2026-12-07T22:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Marketing Dive",
-   "lang": "en"
-  },
-  {
    "title": "AI assisted web hosting. Hostinger makes it easier than ever.",
    "url": "https://www.youtube.com/shorts/_Uy2aKxHG6I",
    "date": "2026-12-07T21:27:13+00:00",
@@ -1165,39 +1495,6 @@
    "section": "brand",
    "kind": "video",
    "source": "The Futur",
-   "lang": "en"
-  },
-  {
-   "title": "هيئة الاتصالات السعودية تصدر دليلًا لتفعيل IPv6",
-   "url": "https://aitnews.com/2026/12/08/%d8%af%d9%84%d9%8a%d9%84-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3/",
-   "date": "2026-12-07T21:02:48+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "Israel is on the verge of a new government. What next?",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T19:41:02+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC Middle East",
-   "lang": "en"
-  },
-  {
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "date": "2026-12-07T18:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Google AI",
    "lang": "en"
   },
   {
@@ -1223,17 +1520,6 @@
    "lang": "en"
   },
   {
-   "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
-   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-   "date": "2026-12-07T15:51:24+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Marketing Dive",
-   "lang": "en"
-  },
-  {
    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
    "date": "2026-12-07T15:40:40+00:00",
@@ -1242,17 +1528,6 @@
    "section": "ai",
    "kind": "video",
    "source": "AI Explained",
-   "lang": "en"
-  },
-  {
-   "title": "How to Use ChatGPT Dots as Your AI Marketing Assistant",
-   "url": "https://www.youtube.com/shorts/_vGWvXhDziU",
-   "date": "2026-12-07T15:00:35+00:00",
-   "video": "_vGWvXhDziU",
-   "short": true,
-   "section": "mkt",
-   "kind": "video",
-   "source": "HubSpot Marketing",
    "lang": "en"
   },
   {
@@ -1289,17 +1564,6 @@
    "lang": "en"
   },
   {
-   "title": "لماذا لم تتطور رغم استخدام الذكاء الاصطناعي؟",
-   "url": "https://www.youtube.com/watch?v=KGBAcPEMen4",
-   "date": "2026-12-07T13:02:08+00:00",
-   "video": "KGBAcPEMen4",
-   "short": false,
-   "section": "ai",
-   "kind": "video",
-   "source": "أسامة الكلثمي",
-   "lang": "ar"
-  },
-  {
    "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
    "url": "https://www.youtube.com/watch?v=2MVPbYbZ7ao",
    "date": "2026-12-07T13:00:08+00:00",
@@ -1308,72 +1572,6 @@
    "section": "growth",
    "kind": "video",
    "source": "Andrew Huberman",
-   "lang": "en"
-  },
-  {
-   "title": "جيتكس جلوبال 2026 يستهل فعالياته بقمة جيتكس",
-   "url": "https://aitnews.com/2026/12/07/%d8%ac%d9%8a%d8%aa%d9%83%d8%b3-2026-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-   "date": "2026-12-07T12:38:50+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
-   "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
-   "date": "2026-12-07T12:00:14+00:00",
-   "video": "ueLPr_YjAnY",
-   "short": false,
-   "section": "ai",
-   "kind": "video",
-   "source": "IBM Technology",
-   "lang": "en"
-  },
-  {
-   "title": "أمازون وأنثروبيك تتيحان «كلود» داخل مراكز بيانات العملاء",
-   "url": "https://aitnews.com/2026/12/07/%d9%83%d9%84%d9%88%d8%af-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1/",
-   "date": "2026-12-07T11:28:06+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "كاسبرسكي تحدد خمسة اتجاهات لأمن المؤسسات في 2027",
-   "url": "https://aitnews.com/2026/12/07/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a4%d8%b3%d8%b3%d8%a7%d8%aa-2027/",
-   "date": "2026-12-07T11:13:42+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "حضور النجوم العالميين لا يدعم المهرجانات | بودكاست النشرة السينمائية",
-   "url": "https://www.youtube.com/watch?v=7JGRz4vinjM",
-   "date": "2026-12-07T11:00:34+00:00",
-   "video": "7JGRz4vinjM",
-   "short": false,
-   "section": "culture",
-   "kind": "video",
-   "source": "إذاعة ثمانية",
-   "lang": "ar"
-  },
-  {
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T10:49:32+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC Middle East",
    "lang": "en"
   },
   {
@@ -1399,28 +1597,6 @@
    "lang": "en"
   },
   {
-   "title": "Harness Adapters for All, Now!",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "date": "2026-12-07T00:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
-   "lang": "en"
-  },
-  {
-   "title": "هل إنجازات الناس مضخّمة في لينكدإن؟",
-   "url": "https://www.youtube.com/shorts/enCJpdO0jRQ",
-   "date": "2026-12-06T16:52:45+00:00",
-   "video": "enCJpdO0jRQ",
-   "short": true,
-   "section": "culture",
-   "kind": "video",
-   "source": "إذاعة ثمانية",
-   "lang": "ar"
-  },
-  {
    "title": "ليه العميل مبقاش بيشتري زي زمان؟ أسرار عقلية عميل 2026!",
    "url": "https://www.youtube.com/shorts/aTXm1IUOSPk",
    "date": "2026-12-06T13:08:20+00:00",
@@ -1429,28 +1605,6 @@
    "section": "sales",
    "kind": "video",
    "source": "أحمد خليفة",
-   "lang": "ar"
-  },
-  {
-   "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
-   "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
-   "date": "2026-12-06T12:00:05+00:00",
-   "video": "TmtNq5pELvk",
-   "short": false,
-   "section": "ai",
-   "kind": "video",
-   "source": "IBM Technology",
-   "lang": "en"
-  },
-  {
-   "title": "كيف تلقى خبر إصابته بالسرطان؟",
-   "url": "https://www.youtube.com/shorts/rdWHwzNwctI",
-   "date": "2026-12-06T11:01:18+00:00",
-   "video": "rdWHwzNwctI",
-   "short": true,
-   "section": "culture",
-   "kind": "video",
-   "source": "إذاعة ثمانية",
    "lang": "ar"
   },
   {
@@ -1487,17 +1641,6 @@
    "lang": "en"
   },
   {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "date": "2026-12-05T09:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "OpenAI",
-   "lang": "en"
-  },
-  {
    "title": "خدعوك فقالوا البرمجة انتهت… إعلانات الوظائف زادت 24%!",
    "url": "https://www.youtube.com/watch?v=36V1rldTksk",
    "date": "2026-12-04T19:00:07+00:00",
@@ -1507,39 +1650,6 @@
    "kind": "video",
    "source": "Ali Shahin",
    "lang": "ar"
-  },
-  {
-   "title": "ما حدود استخدام الذكاء الاصطناعي في العمل؟",
-   "url": "https://www.youtube.com/shorts/PNSSP3a4IDE",
-   "date": "2026-12-04T17:03:57+00:00",
-   "video": "PNSSP3a4IDE",
-   "short": true,
-   "section": "ai",
-   "kind": "video",
-   "source": "أسامة الكلثمي",
-   "lang": "ar"
-  },
-  {
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "date": "2026-12-04T16:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "OpenAI",
-   "lang": "en"
-  },
-  {
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "date": "2026-12-04T15:30:06+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
-   "lang": "en"
   },
   {
    "title": "Give Your Agent Tools (n8n Agents Course 5/7)",
@@ -1572,17 +1682,6 @@
    "section": "mkt",
    "kind": "news",
    "source": "Seth Godin",
-   "lang": "en"
-  },
-  {
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
-   "date": "2026-12-04T00:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
    "lang": "en"
   },
   {
@@ -1619,39 +1718,6 @@
    "lang": "ar"
   },
   {
-   "title": "أفضل استثمار عملته في حياتي",
-   "url": "https://www.youtube.com/shorts/28-3Vv4-_CQ",
-   "date": "2026-12-03T18:00:09+00:00",
-   "video": "28-3Vv4-_CQ",
-   "short": true,
-   "section": "ai",
-   "kind": "video",
-   "source": "Ali Shahin",
-   "lang": "ar"
-  },
-  {
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "date": "2026-12-03T18:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Google AI",
-   "lang": "en"
-  },
-  {
-   "title": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "date": "2026-12-03T17:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Google AI",
-   "lang": "en"
-  },
-  {
    "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
    "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA",
    "date": "2026-12-03T16:01:10+00:00",
@@ -1660,50 +1726,6 @@
    "section": "culture",
    "kind": "video",
    "source": "TED-Ed",
-   "lang": "en"
-  },
-  {
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "date": "2026-12-03T14:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Google AI",
-   "lang": "en"
-  },
-  {
-   "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-   "url": "https://www.youtube.com/watch?v=69dViygYEyI",
-   "date": "2026-12-03T13:00:27+00:00",
-   "video": "69dViygYEyI",
-   "short": false,
-   "section": "growth",
-   "kind": "video",
-   "source": "Andrew Huberman",
-   "lang": "en"
-  },
-  {
-   "title": "What does it want?",
-   "url": "https://seths.blog/2026/12/what-does-it-want-2/",
-   "date": "2026-12-03T10:03:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Seth Godin",
-   "lang": "en"
-  },
-  {
-   "title": "“I know how you did that.”",
-   "url": "https://seths.blog/2026/12/i-know-how-you-did-that/",
-   "date": "2026-12-02T10:03:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Seth Godin",
    "lang": "en"
   },
   {
@@ -1748,28 +1770,6 @@
    "section": "sales",
    "kind": "video",
    "source": "أحمد خليفة",
-   "lang": "ar"
-  },
-  {
-   "title": "لو فاكر إن البيع شطارة كلام… أنت غلطان!",
-   "url": "https://www.youtube.com/shorts/Helia8TtOCI",
-   "date": "2026-11-30T18:24:08+00:00",
-   "video": "Helia8TtOCI",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "أحمد خليفة",
-   "lang": "ar"
-  },
-  {
-   "title": "السر ورا الفيديوهات اللي عدادها مبيقفش",
-   "url": "https://www.youtube.com/shorts/62bFXmI8SmY",
-   "date": "2026-11-30T18:00:11+00:00",
-   "video": "62bFXmI8SmY",
-   "short": true,
-   "section": "ai",
-   "kind": "video",
-   "source": "Ali Shahin",
    "lang": "ar"
   },
   {
