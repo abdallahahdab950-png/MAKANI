@@ -1,10 +1,208 @@
 {
- "updated": "2027-01-01T11:13:37.244524+00:00",
+ "updated": "2027-01-02T10:29:14.227823+00:00",
  "items": [
   {
-   "title": "مصرع 40 شخصاً على الأقل في انهيار ثلجي يدفن قرية في كشمير",
-   "url": "https://www.bbc.com/arabic/articles/c5evvd7lg43vo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T10:57:09+00:00",
+   "title": "ماذا استهدفت النيران الأمريكية الإسرائيلية في إيران وماذا عن مصير مجتبى خامنئي؟",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D9%85%D8%A7%D8%B0%D8%A7-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%85%D8%A7%D8%B0%D8%A7-%D8%B9%D9%86-%D9%85%D8%B5%D9%8A%D8%B1-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A",
+   "date": "2027-01-02T10:20:29+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "بينها مجبتى خامنئي.. من هي الشخصيات الإيرانية التي استهدفتها إسرائيل وأمريكا؟",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%85%D8%AC%D8%A8%D8%AA%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D9%86-%D9%87%D9%8A-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA%D9%87%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7",
+   "date": "2027-01-02T10:05:17+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Getting/keeping",
+   "url": "https://seths.blog/2027/01/getting-keeping/",
+   "date": "2027-01-02T10:03:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "mkt",
+   "kind": "news",
+   "source": "Seth Godin",
+   "lang": "en"
+  },
+  {
+   "title": "إيران تطلق صواريخ على إسرائيل ردا على الضربات على أراضيها",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B7%D9%84%D9%82-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B9%D9%84%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7",
+   "date": "2027-01-02T10:02:28+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "As US, Israel resume strikes on Iran, what happens next?",
+   "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "date": "2027-01-02T10:00:45+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "الجيش الأمريكي يعلن إسقاط \"أم القنابل\" على جزيرة إيرانية",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D8%B9%D9%84%D9%89-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+   "date": "2027-01-02T09:59:51+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "إيران تؤكد استهداف منشأة فوردو بضربات أمريكية وإسرائيلية",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%A4%D9%83%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D9%81%D9%88%D8%B1%D8%AF%D9%88-%D8%A8%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9",
+   "date": "2027-01-02T09:57:39+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T09:57:02+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC Middle East",
+   "lang": "en"
+  },
+  {
+   "title": "ما ردود الفعل في لبنان بعد استئناف الحرب الأمريكية الإسرائيلية على إيران؟",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D9%85%D8%A7-%D8%B1%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%81%D8%B9%D9%84-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "date": "2027-01-02T09:55:37+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "إسقاط النظام الإيراني.. هل مازال يشكل هدفا لإسرائيل وأمريكا؟",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%87%D9%84-%D9%85%D8%A7%D8%B2%D8%A7%D9%84-%D9%8A%D8%B4%D9%83%D9%84-%D9%87%D8%AF%D9%81%D8%A7-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7",
+   "date": "2027-01-02T09:52:33+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "ما مبررات ترامب لاستئناف الحرب على إيران؟",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D9%85%D8%A7-%D9%85%D8%A8%D8%B1%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "date": "2027-01-02T09:51:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "فرانس 24",
+   "lang": "ar"
+  },
+  {
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "date": "2027-01-02T09:48:13+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "date": "2027-01-02T09:43:48+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T09:33:32+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC Middle East",
+   "lang": "en"
+  },
+  {
+   "title": "Brighton vs Manchester United LIVE: Premier League",
+   "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+   "date": "2027-01-02T09:32:50+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "date": "2027-01-02T09:03:12+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "date": "2027-01-02T08:57:50+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "date": "2027-01-02T08:48:47+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "Al Jazeera English",
+   "lang": "en"
+  },
+  {
+   "title": "بنحو 440 صاروخاً، لماذا تصاعدت وتيرة الاستهدافات الإيرانية للأردن؟",
+   "url": "https://www.bbc.com/arabic/articles/c23x1ggg2m8o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T08:46:49+00:00",
    "video": "",
    "short": false,
    "section": "world",
@@ -13,20 +211,9 @@
    "lang": "ar"
   },
   {
-   "title": "كوبا: سكان هافانا يستقبلون العام الجديد وسط مخاوف من تجدد الضربات الأمريكية",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%83%D9%88%D8%A8%D8%A7-%D8%B3%D9%83%D8%A7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-   "date": "2027-01-01T10:49:15+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "Ukraine reports six civilians killed during new year truce with Russia",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-   "date": "2027-01-01T10:43:59+00:00",
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "date": "2027-01-02T08:42:48+00:00",
    "video": "",
    "short": false,
    "section": "world",
@@ -35,91 +222,322 @@
    "lang": "en"
   },
   {
-   "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-   "date": "2027-01-01T10:37:01+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
+   "title": "Want to know what metrics you should focus on to grow your business, comment “MAP” for a free",
+   "url": "https://www.youtube.com/shorts/x89dpzw8-gE",
+   "date": "2027-01-02T08:24:29+00:00",
+   "video": "x89dpzw8-gE",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
    "lang": "en"
   },
   {
-   "title": "العاصفة \"إريك\" تجتاح فرنسا وتضع 68 إقليما في حالة تأهب برتقالي",
-   "url": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20270101-%D8%AB%D9%84%D9%88%D8%AC-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A5%D8%B1%D9%8A%D9%83-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D9%82%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA",
-   "date": "2027-01-01T10:36:59+00:00",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:53:12+00:00",
    "video": "",
    "short": false,
    "section": "world",
    "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "لندن.. أضواء الأعياد تزين السماء",
-   "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D9%8A%D8%A8/20270101-%D9%84%D9%86%D8%AF%D9%86-%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%AA%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%A1",
-   "date": "2027-01-01T10:35:53+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "غزة تستقبل 2027 وسط الركام وأمنيات بالعودة إلى البيوت",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D9%85-%D9%88%D8%A3%D9%85%D9%86%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%8A%D9%88%D8%AA",
-   "date": "2027-01-01T10:32:32+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-   "date": "2027-01-01T10:31:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
+   "source": "BBC Middle East",
    "lang": "en"
   },
   {
-   "title": "فرنسا: ماكرون يستعرض حصيلة ولايتَيه في آخر خطاب له بمناسبة رأس السنة",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%88%D9%84%D8%A7%D9%8A%D8%AA%D9%8E%D9%8A%D9%87-%D9%81%D9%8A-%D8%A2%D8%AE%D8%B1-%D8%AE%D8%B7%D8%A7%D8%A8-%D9%84%D9%87-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
-   "date": "2027-01-01T10:26:30+00:00",
+   "title": "ما هي \"أم القنابل\"؟",
+   "url": "https://www.bbc.com/arabic/articles/c6ly0gdxd5jlo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T04:10:35+00:00",
    "video": "",
    "short": false,
    "section": "world",
    "kind": "news",
-   "source": "فرانس 24",
+   "source": "BBC عربي",
    "lang": "ar"
   },
   {
-   "title": "عروض الألعاب النارية تضيء سماء المدن احتفالا بعام 2027",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B6%D9%8A%D8%A1-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7-%D8%A8%D8%B9%D8%A7%D9%85-2027",
-   "date": "2027-01-01T10:19:38+00:00",
+   "title": "Most people underestimate the things they have to say no to when building.",
+   "url": "https://www.youtube.com/shorts/kg1xIyuExp8",
+   "date": "2027-01-02T00:24:27+00:00",
+   "video": "kg1xIyuExp8",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "انفجار يهز حياً بـ \"أكمله\" في نيويورك ويسفر عن 8 إصابات",
+   "url": "https://www.bbc.com/arabic/articles/cqzjj4km7k4po?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T22:38:19+00:00",
    "video": "",
    "short": false,
    "section": "world",
    "kind": "news",
-   "source": "فرانس 24",
+   "source": "BBC عربي",
    "lang": "ar"
   },
   {
-   "title": "اليمن.. حطب في حقيبة مسافر يثير الاستغراب",
-   "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D9%8A%D8%A8/20270101-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AD%D8%B7%D8%A8-%D9%81%D9%8A-%D8%AD%D9%82%D9%8A%D8%A8%D8%A9-%D9%85%D8%B3%D8%A7%D9%81%D8%B1-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%BA%D8%B1%D8%A7%D8%A8",
-   "date": "2027-01-01T10:18:47+00:00",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T22:20:53+00:00",
    "video": "",
    "short": false,
    "section": "world",
    "kind": "news",
-   "source": "فرانس 24",
+   "source": "BBC Middle East",
+   "lang": "en"
+  },
+  {
+   "title": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران، وبريطانيا تسحب موظفيها من إيران كإجراء احترازي",
+   "url": "https://www.bbc.com/arabic/articles/crx227qd90xxo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T19:54:55+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "الجيش اللبناني يتحدث عن إصابات بين صفوفه في احتجاجات لمناصرين لحزب الله",
+   "url": "https://www.bbc.com/arabic/articles/cmgqq3v7v83qo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T18:12:48+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "This year, make sure friendship gets a spot on your calendar #TEDTalks",
+   "url": "https://www.youtube.com/shorts/UoHp3hhbXFg",
+   "date": "2027-01-01T18:00:39+00:00",
+   "video": "UoHp3hhbXFg",
+   "short": true,
+   "section": "growth",
+   "kind": "video",
+   "source": "TED",
+   "lang": "en"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-01T18:00:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "علامة إن شركتك مو جاهزة لوكيل ذكاء اصطناعي",
+   "url": "https://www.youtube.com/shorts/Uy7kl6V4BUE",
+   "date": "2027-01-01T17:03:49+00:00",
+   "video": "Uy7kl6V4BUE",
+   "short": true,
+   "section": "ai",
+   "kind": "video",
+   "source": "أسامة الكلثمي",
+   "lang": "ar"
+  },
+  {
+   "title": "My BEST marketing advice in one word",
+   "url": "https://www.youtube.com/shorts/b7pa3otHq20",
+   "date": "2027-01-01T17:00:12+00:00",
+   "video": "b7pa3otHq20",
+   "short": true,
+   "section": "brand",
+   "kind": "video",
+   "source": "GaryVee",
+   "lang": "en"
+  },
+  {
+   "title": "We Beat Covid",
+   "url": "https://www.youtube.com/shorts/UDC5_6kSUi0",
+   "date": "2027-01-01T16:24:25+00:00",
+   "video": "UDC5_6kSUi0",
+   "short": true,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "AI News: Anthropic Really Messed This Up",
+   "url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+   "date": "2027-01-01T16:00:25+00:00",
+   "video": "djqWBt0TY1A",
+   "short": false,
+   "section": "ai",
+   "kind": "video",
+   "source": "Matt Wolfe",
+   "lang": "en"
+  },
+  {
+   "title": "Why I Create Art That Vanishes | Azusa Murakami | TED",
+   "url": "https://www.youtube.com/watch?v=DanhRCLSFxw",
+   "date": "2027-01-01T16:00:08+00:00",
+   "video": "DanhRCLSFxw",
+   "short": false,
+   "section": "growth",
+   "kind": "video",
+   "source": "TED",
+   "lang": "en"
+  },
+  {
+   "title": "The Digital Nomad Life, 5 Seconds After the Selfie",
+   "url": "https://www.youtube.com/shorts/73Tw4jd0idQ",
+   "date": "2027-01-01T15:00:22+00:00",
+   "video": "73Tw4jd0idQ",
+   "short": true,
+   "section": "mkt",
+   "kind": "video",
+   "source": "Ahrefs",
+   "lang": "en"
+  },
+  {
+   "title": "راؤول كاسترو يتحدث إلى الشعب الكوبي بعد الضربات الأمريكية",
+   "url": "https://www.bbc.com/arabic/articles/cwg771z9g1g7o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T14:38:25+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "اختراق «زابير» يعرّض مفاتيح الوصول للخطر حتى بعد حذف المهام",
+   "url": "https://aitnews.com/2027/01/01/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1-%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84/",
+   "date": "2027-01-01T14:22:18+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "نيويورك تفرض الإبلاغ عن حوادث الذكاء الاصطناعي الحرجة خلال 72 ساعة",
+   "url": "https://aitnews.com/2027/01/01/%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+   "date": "2027-01-01T14:22:00+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "If You Want 2027 to Be the Best Year of Your Life, Watch This.",
+   "url": "https://www.youtube.com/watch?v=S53L_Onqscc",
+   "date": "2027-01-01T14:19:04+00:00",
+   "video": "S53L_Onqscc",
+   "short": false,
+   "section": "sales",
+   "kind": "video",
+   "source": "Alex Hormozi",
+   "lang": "en"
+  },
+  {
+   "title": "بكين تتعهّد بالردّ مع بدء قيود أمريكية على استيراد السيارات الصينية وبيعها",
+   "url": "https://aitnews.com/2027/01/01/%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7/",
+   "date": "2027-01-01T14:18:10+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "واشنطن تمدّد التزامها باستخدام محطة الفضاء حتى 2032 وتطلب من ناسا خطة لقاعدة قمرية",
+   "url": "https://aitnews.com/2027/01/01/%d9%86%d8%a7%d8%b3%d8%a7-%d9%85%d8%ad%d8%b7%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d9%82%d9%85%d8%b1%d9%8a%d8%a9/",
+   "date": "2027-01-01T14:18:03+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "الهند تُلزم واتساب وتطبيقات أخرى بربط الحسابات الجديدة بشريحة الهاتف",
+   "url": "https://aitnews.com/2027/01/01/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9/",
+   "date": "2027-01-01T14:17:54+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "أنثروبيك أرسلت عناوين محادثات «كلود» بالخطأ إلى شركة لمكافحة الاحتيال",
+   "url": "https://aitnews.com/2027/01/01/%d9%83%d9%84%d9%88%d8%af-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa/",
+   "date": "2027-01-01T14:17:49+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "الرقاقات تشكّل 52.7% من قيمة صادرات كوريا الجنوبية في ديسمبر",
+   "url": "https://aitnews.com/2027/01/01/%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8%d9%8a%d8%a9/",
+   "date": "2027-01-01T14:17:39+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "سبيس إكس تطرح «غروك 5» تجريبيًا لمهام البرمجة والهندسة",
+   "url": "https://aitnews.com/2027/01/01/%d8%ba%d8%b1%d9%88%d9%83-5-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d9%88%d8%a7%d9%84%d9%87%d9%86%d8%af%d8%b3%d8%a9/",
+   "date": "2027-01-01T14:16:56+00:00",
+   "video": "",
+   "short": false,
+   "section": "ai",
+   "kind": "news",
+   "source": "البوابة العربية للأخبار التقنية",
+   "lang": "ar"
+  },
+  {
+   "title": "I Used Photoshop With NO HANDS",
+   "url": "https://www.youtube.com/shorts/gkcx22Z7lqs",
+   "date": "2027-01-01T14:01:49+00:00",
+   "video": "gkcx22Z7lqs",
+   "short": true,
+   "section": "ai",
+   "kind": "video",
+   "source": "Matt Wolfe",
+   "lang": "en"
+  },
+  {
+   "title": "مقتل 18 فلسطينياً في غزة، وحماس تدعو إلى عدم توفير \"غطاء سياسي لجرائم\" حكومة آيزنكوت",
+   "url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T12:29:35+00:00",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
+   "lang": "ar"
+  },
+  {
+   "title": "بودكاست وارد مع محمد الشثري — قريبًا",
+   "url": "https://www.youtube.com/watch?v=QlTeQEY4Uxo",
+   "date": "2027-01-01T11:00:32+00:00",
+   "video": "QlTeQEY4Uxo",
+   "short": false,
+   "section": "culture",
+   "kind": "video",
+   "source": "إذاعة ثمانية",
    "lang": "ar"
   },
   {
@@ -134,50 +552,6 @@
    "lang": "en"
   },
   {
-   "title": "New Year protests erupt in Berlin over house evictions",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-   "date": "2027-01-01T09:57:56+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "مقتل عشرة أشخاص بينهم طفلان في غارات ونيران إسرائيلية في غزة",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270101-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D8%B4%D8%B1%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B7%D9%81%D9%84%D8%A7%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9",
-   "date": "2027-01-01T09:51:14+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "فرانس 24",
-   "lang": "ar"
-  },
-  {
-   "title": "مقتل 11 يمنياً في غارة شمال صنعاء وسط اتهامات للسعودية",
-   "url": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T09:49:19+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-   "date": "2027-01-01T09:41:06+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
    "title": "Inside AI's black box: The year in interpretability",
    "url": "https://www.youtube.com/watch?v=6M6NGnJP1WA",
    "date": "2027-01-01T09:30:02+00:00",
@@ -189,72 +563,6 @@
    "lang": "en"
   },
   {
-   "title": "مقتل 13 فلسطينياً في غزة، وليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
-   "url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T09:24:25+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-   "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-   "date": "2027-01-01T08:43:39+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Israeli attacks in Gaza kill 15, including two children",
-   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-   "date": "2027-01-01T08:36:29+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "Marketing Mistake To Avoid",
-   "url": "https://www.youtube.com/shorts/FQAMBZN40f0",
-   "date": "2027-01-01T08:24:28+00:00",
-   "video": "FQAMBZN40f0",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
-   "title": "From Havana: Cuba on edge amid fears of another US attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-   "date": "2027-01-01T08:12:45+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "Al Jazeera English",
-   "lang": "en"
-  },
-  {
-   "title": "ترامب: \"لم أتخذ قراراً بشأن استئناف الضربات العسكرية ضد إيران\"",
-   "url": "https://www.bbc.com/arabic/articles/cq999p9x4m2zo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T05:16:05+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
    "title": "In 2008, I asked a livestream who still read the paper",
    "url": "https://www.youtube.com/shorts/MMoBQZNsSfc",
    "date": "2027-01-01T01:00:00+00:00",
@@ -263,28 +571,6 @@
    "section": "brand",
    "kind": "video",
    "source": "GaryVee",
-   "lang": "en"
-  },
-  {
-   "title": "بالصور: كيف استقبل العالم سنة 2027؟",
-   "url": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T00:45:07+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
-   "title": "If sales drop, before changing your script or offer, read your team all the testimonials that",
-   "url": "https://www.youtube.com/shorts/dE_nuVWdp1U",
-   "date": "2027-01-01T00:24:26+00:00",
-   "video": "dE_nuVWdp1U",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
    "lang": "en"
   },
   {
@@ -299,39 +585,6 @@
    "lang": "en"
   },
   {
-   "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
-   "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86/",
-   "date": "2026-12-31T21:45:50+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
-   "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
-   "date": "2026-12-31T21:30:15+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
-   "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
-   "date": "2026-12-31T21:15:29+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
    "title": "Why so many businesses have AAA in their name",
    "url": "https://www.youtube.com/shorts/hooB_FXD-eI",
    "date": "2026-12-31T21:00:30+00:00",
@@ -341,17 +594,6 @@
    "kind": "video",
    "source": "GaryVee",
    "lang": "en"
-  },
-  {
-   "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
-   "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9/",
-   "date": "2026-12-31T20:59:40+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
   },
   {
    "title": "لا تدفع لـ Claude قبل ما تجرب النموذج المجاني ده!",
@@ -387,17 +629,6 @@
    "lang": "en"
   },
   {
-   "title": "She barely stops on each handbag. That’s how she sells them live.",
-   "url": "https://www.youtube.com/shorts/C4PRz8yGzso",
-   "date": "2026-12-31T19:00:38+00:00",
-   "video": "C4PRz8yGzso",
-   "short": true,
-   "section": "brand",
-   "kind": "video",
-   "source": "GaryVee",
-   "lang": "en"
-  },
-  {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
    "date": "2026-12-31T18:30:00+00:00",
@@ -407,17 +638,6 @@
    "kind": "news",
    "source": "TechCrunch AI",
    "lang": "en"
-  },
-  {
-   "title": "الجيش اللبناني يؤكد \"احترام استقلال القضاء\" وأنصار حزب الله يقطعون عدة طرق",
-   "url": "https://www.bbc.com/arabic/articles/cq8jjewzmzk9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T18:07:40+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
   },
   {
    "title": "The best time to address homelessness? Before it happens. #TEDTalks",
@@ -442,17 +662,6 @@
    "lang": "ar"
   },
   {
-   "title": "Hack To Convert More Leads",
-   "url": "https://www.youtube.com/shorts/Gqgnjs3nzFI",
-   "date": "2026-12-31T16:24:20+00:00",
-   "video": "Gqgnjs3nzFI",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
    "title": "How to Build a Reputation That Gets You Job Referrals | Stephen Oommen | TED",
    "url": "https://www.youtube.com/watch?v=BydWNvvUuqA",
    "date": "2026-12-31T16:00:19+00:00",
@@ -462,17 +671,6 @@
    "kind": "video",
    "source": "TED",
    "lang": "en"
-  },
-  {
-   "title": "مقتل مصور قناة الجزيرة في هجوم على فندق شرقي السودان",
-   "url": "https://www.bbc.com/arabic/articles/ck8ddgr7dz2no?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T15:30:02+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
   },
   {
    "title": "STOP qualifying prospects...",
@@ -508,61 +706,6 @@
    "lang": "en"
   },
   {
-   "title": "الصين تشترط اختبار حماية خصوصية المحيطين بمستخدمي النظارات والساعات الذكية",
-   "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9/",
-   "date": "2026-12-31T13:47:09+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "«زوهو» تحذّر من طلبات دفع احتيالية بعد اختراق حسابَي موظّفَين ونسخ بيانات عملاء",
-   "url": "https://aitnews.com/2026/12/31/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d9%88%d9%87%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a1/",
-   "date": "2026-12-31T13:46:54+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "تحقيق لرويترز يكشف كيف تؤمّن مصانع الرقاقات الصينية قطع الغيار النادرة",
-   "url": "https://aitnews.com/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d9%85%d8%b9%d8%af%d8%a7%d8%aa-%d8%aa%d8%b5%d9%86%d9%8a%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
-   "date": "2026-12-31T13:46:32+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "أنثروبيك تعلن صدّ محاولات اختراق وتضع الأمن أولًا ولو تباطأ تطوير نماذجها",
-   "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac/",
-   "date": "2026-12-31T13:46:05+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "البوابة العربية للأخبار التقنية",
-   "lang": "ar"
-  },
-  {
-   "title": "تعرف على الأسرار الكيميائية التي ترسم سماء ليلة رأس السنة",
-   "url": "https://www.bbc.com/arabic/articles/c8x2257w33y6o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T13:44:28+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC عربي",
-   "lang": "ar"
-  },
-  {
    "title": "Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor",
    "url": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/",
    "date": "2026-12-31T13:30:00+00:00",
@@ -582,17 +725,6 @@
    "section": "growth",
    "kind": "video",
    "source": "Andrew Huberman",
-   "lang": "en"
-  },
-  {
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T12:33:17+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC Middle East",
    "lang": "en"
   },
   {
@@ -651,25 +783,14 @@
    "lang": "en"
   },
   {
-   "title": "Distraction kill more businesses than competition ever does.",
-   "url": "https://www.youtube.com/shorts/YiKBMuyQBpU",
-   "date": "2026-12-31T00:24:28+00:00",
-   "video": "YiKBMuyQBpU",
-   "short": true,
-   "section": "sales",
-   "kind": "video",
-   "source": "Alex Hormozi",
-   "lang": "en"
-  },
-  {
-   "title": "How I Learned A New Language With AI",
-   "url": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
-   "date": "2026-12-30T22:03:54+00:00",
-   "video": "5Tkm88jI2ZY",
-   "short": true,
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "date": "2026-12-31T00:00:00+00:00",
+   "video": "",
+   "short": false,
    "section": "ai",
-   "kind": "video",
-   "source": "Matt Wolfe",
+   "kind": "news",
+   "source": "Hugging Face",
    "lang": "en"
   },
   {
@@ -726,17 +847,6 @@
    "kind": "video",
    "source": "ياسر الحزيمي",
    "lang": "ar"
-  },
-  {
-   "title": "I Created a Fake Philosopher — and Fooled the World | Andrea Colamedici | TED",
-   "url": "https://www.youtube.com/watch?v=Wm_ty0r23iU",
-   "date": "2026-12-30T16:00:27+00:00",
-   "video": "Wm_ty0r23iU",
-   "short": false,
-   "section": "growth",
-   "kind": "video",
-   "source": "TED",
-   "lang": "en"
   },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -849,17 +959,6 @@
    "lang": "en"
   },
   {
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "date": "2026-12-30T00:00:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "Hugging Face",
-   "lang": "en"
-  },
-  {
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
    "date": "2026-12-29T23:23:56+00:00",
@@ -882,17 +981,6 @@
    "lang": "en"
   },
   {
-   "title": "Why I have mixed feelings about Anthropic...",
-   "url": "https://www.youtube.com/shorts/JvNhxEwfWo4",
-   "date": "2026-12-29T19:04:50+00:00",
-   "video": "JvNhxEwfWo4",
-   "short": true,
-   "section": "ai",
-   "kind": "video",
-   "source": "Matt Wolfe",
-   "lang": "en"
-  },
-  {
    "title": "الصين تشعل المنافسة في صناعة الفيديو بالذكاء الاصطناعي!",
    "url": "https://www.youtube.com/watch?v=YRR_-pSDtMo",
    "date": "2026-12-29T19:00:08+00:00",
@@ -902,17 +990,6 @@
    "kind": "video",
    "source": "Ali Shahin",
    "lang": "ar"
-  },
-  {
-   "title": "If hearing your voice in a video makes you cringe, this might be the reason #TEDTalks",
-   "url": "https://www.youtube.com/shorts/lH4EOcF4ygI",
-   "date": "2026-12-29T18:00:14+00:00",
-   "video": "lH4EOcF4ygI",
-   "short": true,
-   "section": "growth",
-   "kind": "video",
-   "source": "TED",
-   "lang": "en"
   },
   {
    "title": "مستحيل تنسى أي مهمة كلفت فيها فريقك",
@@ -940,17 +1017,6 @@
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "date": "2026-12-29T16:05:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "ai",
-   "kind": "news",
-   "source": "TechCrunch AI",
-   "lang": "en"
-  },
-  {
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "date": "2026-12-29T15:45:00+00:00",
    "video": "",
    "short": false,
    "section": "ai",
@@ -1091,17 +1157,6 @@
    "lang": "en"
   },
   {
-   "title": "أنت في أي مستوى من الذكاء الاصطناعي؟",
-   "url": "https://www.youtube.com/shorts/vsq76TfEWQk",
-   "date": "2026-12-28T16:41:13+00:00",
-   "video": "vsq76TfEWQk",
-   "short": true,
-   "section": "ai",
-   "kind": "video",
-   "source": "أسامة الكلثمي",
-   "lang": "ar"
-  },
-  {
    "title": "6 ways to stick to your 2027 resolutions with Search",
    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "date": "2026-12-28T16:00:00+00:00",
@@ -1110,17 +1165,6 @@
    "section": "ai",
    "kind": "news",
    "source": "Google AI",
-   "lang": "en"
-  },
-  {
-   "title": "Google’s AI Cites This Page. Its Search Traffic Fell 76%",
-   "url": "https://www.youtube.com/shorts/BLYYQ5h59DE",
-   "date": "2026-12-28T15:00:19+00:00",
-   "video": "BLYYQ5h59DE",
-   "short": true,
-   "section": "mkt",
-   "kind": "video",
-   "source": "Ahrefs",
    "lang": "en"
   },
   {
@@ -1144,17 +1188,6 @@
    "kind": "video",
    "source": "أحمد خليفة",
    "lang": "ar"
-  },
-  {
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T17:51:10+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC Middle East",
-   "lang": "en"
   },
   {
    "title": "بطل تجري وراء الذكاء الاصطناعي في 2027",
@@ -1198,28 +1231,6 @@
    "section": "mkt",
    "kind": "news",
    "source": "Seth Godin",
-   "lang": "en"
-  },
-  {
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T09:18:03+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC Middle East",
-   "lang": "en"
-  },
-  {
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T09:13:58+00:00",
-   "video": "",
-   "short": false,
-   "section": "world",
-   "kind": "news",
-   "source": "BBC Middle East",
    "lang": "en"
   },
   {
@@ -1276,17 +1287,6 @@
    "kind": "video",
    "source": "Ali Shahin",
    "lang": "ar"
-  },
-  {
-   "title": "Better is possible",
-   "url": "https://seths.blog/2026/12/better-is-possible/",
-   "date": "2026-12-25T10:03:00+00:00",
-   "video": "",
-   "short": false,
-   "section": "mkt",
-   "kind": "news",
-   "source": "Seth Godin",
-   "lang": "en"
   },
   {
    "title": "Why Your Prices Attract the Wrong Clients",
@@ -1551,17 +1551,6 @@
    "kind": "news",
    "source": "OpenAI",
    "lang": "en"
-  },
-  {
-   "title": "عهد كامل: أن تصنع الأفلام في بلد بلا سينما | بودكاست النشرة السينمائية",
-   "url": "https://www.youtube.com/watch?v=5kCXxYvgtCY",
-   "date": "2026-12-21T10:30:23+00:00",
-   "video": "5kCXxYvgtCY",
-   "short": false,
-   "section": "culture",
-   "kind": "video",
-   "source": "إذاعة ثمانية",
-   "lang": "ar"
   },
   {
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -2122,6 +2111,17 @@
    "section": "mkt",
    "kind": "video",
    "source": "سارة السيد",
+   "lang": "ar"
+  },
+  {
+   "title": "هجمات متبادلة بين الولايات المتحدة وإسرائيل وإيران، وترامب يرجح مقتل مجتبى خامنئي",
+   "url": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt?at_medium=RSS&at_campaign=rss",
+   "date": "",
+   "video": "",
+   "short": false,
+   "section": "world",
+   "kind": "news",
+   "source": "BBC عربي",
    "lang": "ar"
   }
  ],
